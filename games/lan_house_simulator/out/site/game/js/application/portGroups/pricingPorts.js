@@ -1,9 +1,9 @@
-import { createPromotionStatusPort } from "../promotionStatusPort.js?v=6833c3e7603d";
-import { createPricingInsightsPort } from "../pricingInsightsPort.js?v=6833c3e7603d";
-import { createHourlyPriceStatusPort } from "../hourlyPriceStatusPort.js?v=6833c3e7603d";
-import { createRetailPriceStatusPort } from "../retailPriceStatusPort.js?v=6833c3e7603d";
-import { createDeskPricingPort } from "../deskPricingPort.js?v=6833c3e7603d";
-import { createPricingPort } from "../pricingPort.js?v=6833c3e7603d";
+import { createPromotionStatusPort } from "../promotionStatusPort.js?v=066569730f10";
+import { createPricingInsightsPort } from "../pricingInsightsPort.js?v=066569730f10";
+import { createHourlyPriceStatusPort } from "../hourlyPriceStatusPort.js?v=066569730f10";
+import { createRetailPriceStatusPort } from "../retailPriceStatusPort.js?v=066569730f10";
+import { createDeskPricingPort } from "../deskPricingPort.js?v=066569730f10";
+import { createPricingPort } from "../pricingPort.js?v=066569730f10";
 /** Compose both commands and projections without capturing a particular save. */
 export function createPricingPorts(getState) {
     return {

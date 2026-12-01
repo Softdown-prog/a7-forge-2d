@@ -1,6 +1,6 @@
-import { gameYear } from "../sim/era.js?v=6833c3e7603d";
-import { priceIndex } from "../sim/historicalEconomy.js?v=6833c3e7603d";
-import { monthlyBills, energyMonthlyEstimate } from "../sim/economy.js?v=6833c3e7603d";
+import { gameYear } from "../sim/era.js?v=066569730f10";
+import { priceIndex } from "../sim/historicalEconomy.js?v=066569730f10";
+import { monthlyBills, energyMonthlyEstimate } from "../sim/economy.js?v=066569730f10";
 export function createFinancialAdminOverviewPort(getState) {
     const money = (n) => "R$ " + n.toLocaleString("pt-BR");
     return { snapshot() {

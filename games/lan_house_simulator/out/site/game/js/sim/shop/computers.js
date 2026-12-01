@@ -1,13 +1,13 @@
-import { installedLcd } from "../computerModels.js?v=6833c3e7603d";
-import { installedWindows } from "../eraCatalog.js?v=6833c3e7603d";
-import { linuxMachineSpec, linuxMachineFor } from "../linuxMachines.js?v=6833c3e7603d";
-import { linuxUnlocked } from "../linuxQuest.js?v=6833c3e7603d";
-import { fixedLayoutObjects, layoutGoals, layoutPlacementIssue, objectTouchesCustomer } from "../layoutGeometry.js?v=6833c3e7603d";
-import { navigableRoute } from "../navigation.js?v=6833c3e7603d";
-import { entrance } from "../simulationState.js?v=6833c3e7603d";
-import { emptyStationAccount } from "../stationAccounting.js?v=6833c3e7603d";
-import { stationPoweredOn } from "../stationPower.js?v=6833c3e7603d";
-import { shopPrice } from "./pricing.js?v=6833c3e7603d";
+import { installedLcd } from "../computerModels.js?v=066569730f10";
+import { installedWindows } from "../eraCatalog.js?v=066569730f10";
+import { linuxMachineSpec, linuxMachineFor } from "../linuxMachines.js?v=066569730f10";
+import { linuxUnlocked } from "../linuxQuest.js?v=066569730f10";
+import { fixedLayoutObjects, layoutGoals, layoutPlacementIssue, objectTouchesCustomer } from "../layoutGeometry.js?v=066569730f10";
+import { navigableRoute } from "../navigation.js?v=066569730f10";
+import { entrance } from "../simulationState.js?v=066569730f10";
+import { emptyStationAccount } from "../stationAccounting.js?v=066569730f10";
+import { stationPoweredOn } from "../stationPower.js?v=066569730f10";
+import { shopPrice } from "./pricing.js?v=066569730f10";
 /** Previews the same candidate and shifted annex station IDs as a real purchase.
  * Never mutates the active save, changes RNG or charges money.
  */

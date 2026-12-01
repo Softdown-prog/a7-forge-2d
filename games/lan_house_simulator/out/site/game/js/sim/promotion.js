@@ -1,6 +1,6 @@
-import { DAY_MINUTES, LAST_ADMISSION_MINUTE } from "./types.js?v=6833c3e7603d";
-import { GAME_LAST_MINUTE } from "./mailCalendar.js?v=6833c3e7603d";
-import { isHistorical, priceIndex, yearFromMinutes } from "./historicalEconomy.js?v=6833c3e7603d";
+import { DAY_MINUTES, LAST_ADMISSION_MINUTE } from "./types.js?v=066569730f10";
+import { GAME_LAST_MINUTE } from "./mailCalendar.js?v=066569730f10";
+import { isHistorical, priceIndex, yearFromMinutes } from "./historicalEconomy.js?v=066569730f10";
 /** A campanha utiliza o relógio do jogo, sem timers de navegador ou renda artificial. */
 /** Mantido para compatibilidade com saves clássicos e auditorias anteriores. */
 export const PROMOTION_COST = 120;

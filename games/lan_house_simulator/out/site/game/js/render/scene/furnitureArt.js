@@ -1,11 +1,11 @@
-import { furnitureSlots } from "../../sim/furnitureLayout.js?v=6833c3e7603d";
-import { roomBounds } from "../../sim/room.js?v=6833c3e7603d";
-import { roomWidth } from "../../sim/simulationState.js?v=6833c3e7603d";
-import { cosmeticAvailable } from "../../sim/premiumCosmetics.js?v=6833c3e7603d";
-import { yearFromMinutes } from "../../sim/historicalEconomy.js?v=6833c3e7603d";
-import { cuboid, iso } from "../isometric.js?v=6833c3e7603d";
-import { drawWallPoster, purchasedPosterKind } from "../posterArt.js?v=6833c3e7603d";
-import { drawPremiumWallPoster } from "../premiumRoomArt.js?v=6833c3e7603d";
+import { furnitureSlots } from "../../sim/furnitureLayout.js?v=066569730f10";
+import { roomBounds } from "../../sim/room.js?v=066569730f10";
+import { roomWidth } from "../../sim/simulationState.js?v=066569730f10";
+import { cosmeticAvailable } from "../../sim/premiumCosmetics.js?v=066569730f10";
+import { yearFromMinutes } from "../../sim/historicalEconomy.js?v=066569730f10";
+import { cuboid, iso } from "../isometric.js?v=066569730f10";
+import { drawWallPoster, purchasedPosterKind } from "../posterArt.js?v=066569730f10";
+import { drawPremiumWallPoster } from "../premiumRoomArt.js?v=066569730f10";
 /** Shared purchased furniture, legacy decorations and posters. */
 export function drawPurchasedFurniture(ctx, camera, kind, x, y, rotation = 0, posterKind = "city", axis = "x", premiumIndex) {
     if (kind === "poster") {

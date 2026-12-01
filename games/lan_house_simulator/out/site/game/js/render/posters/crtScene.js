@@ -1,4 +1,4 @@
-import { poly, disk, line } from "./primitives.js?v=6833c3e7603d";
+import { poly, disk, line } from "./primitives.js?v=066569730f10";
 /** The terminal and arcade posters share the original CRT scene geometry. */
 export function paintCrtScene(c, kind) {
     c.fillStyle = kind === "terminal" ? "#628778" : "#786488";

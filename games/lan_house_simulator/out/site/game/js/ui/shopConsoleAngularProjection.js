@@ -1,8 +1,8 @@
 /** Read-only PS1/PS2 projections; all purchase rules remain in the game ports. */
-import { nextPs1DiscReleaseYear } from "../application/ps1ShopDiscPort.js?v=6833c3e7603d";
-import { ps1ProceduralCover } from "./ps1CoverArt.js?v=6833c3e7603d";
-import { ps2ProceduralCover } from "./ps2CoverArt.js?v=6833c3e7603d";
-import { UNKNOWN_TOP_GAMES_TITLE, UNKNOWN_TOP_GAMES_GENRE } from "./topGamesConcealment.js?v=6833c3e7603d";
+import { nextPs1DiscReleaseYear } from "../application/ps1ShopDiscPort.js?v=066569730f10";
+import { ps1ProceduralCover } from "./ps1CoverArt.js?v=066569730f10";
+import { ps2ProceduralCover } from "./ps2CoverArt.js?v=066569730f10";
+import { UNKNOWN_TOP_GAMES_TITLE, UNKNOWN_TOP_GAMES_GENRE } from "./topGamesConcealment.js?v=066569730f10";
 const money = (v) => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
 export function projectPs1Disc(row) {
     const price = money(row.price);

@@ -1,6 +1,6 @@
 /** PS2 scene station: rules, render and registry are independent responsibilities. */
-import { ps2StationPoint, ps2PlayableGame } from "../../../sim/ps2.js?v=6833c3e7603d";
-import { drawPs2Station } from "../../ps2Art.js?v=6833c3e7603d";
+import { ps2StationPoint, ps2PlayableGame } from "../../../sim/ps2.js?v=066569730f10";
+import { drawPs2Station } from "../../ps2Art.js?v=066569730f10";
 export function collectPs2Entries(ctx, camera, s, elapsedSeconds) {
     const entries = [];
     for (let i = 0; i < (s.ps2Stations?.length ?? 0); i++) {

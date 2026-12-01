@@ -1,8 +1,8 @@
-import { ps1OpenSeat, ps1SessionPrice, ps1HourPrice } from "./ps1.js?v=6833c3e7603d";
-import { ps2OpenSeat, ps2SessionPrice, ps2HourPrice } from "./ps2.js?v=6833c3e7603d";
-import { consoleSeat, consoleApproach, consoleStations } from "./consoleLayout.js?v=6833c3e7603d";
-import { sessionPlan, shouldConsiderConsole } from "./customerChoices.js?v=6833c3e7603d";
-import { navigableRoute, canTraverseLocalStep } from "./navigation.js?v=6833c3e7603d";
+import { ps1OpenSeat, ps1SessionPrice, ps1HourPrice } from "./ps1.js?v=066569730f10";
+import { ps2OpenSeat, ps2SessionPrice, ps2HourPrice } from "./ps2.js?v=066569730f10";
+import { consoleSeat, consoleApproach, consoleStations } from "./consoleLayout.js?v=066569730f10";
+import { sessionPlan, shouldConsiderConsole } from "./customerChoices.js?v=066569730f10";
+import { navigableRoute, canTraverseLocalStep } from "./navigation.js?v=066569730f10";
 export function chooseConsoleSession(s, c, wanted, remaining, pc) {
     if (c.multiplayerVisitId !== undefined || !shouldConsiderConsole(c, pc))
         return null;

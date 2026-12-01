@@ -1,5 +1,5 @@
-import { DAY_MINUTES } from "./types.js?v=6833c3e7603d";
-import { priceIndex, yearFromMinutes } from "./historicalEconomy.js?v=6833c3e7603d";
+import { DAY_MINUTES } from "./types.js?v=066569730f10";
+import { priceIndex, yearFromMinutes } from "./historicalEconomy.js?v=066569730f10";
 export const PRINTER_COST = 320;
 export const PRINT_PAGES_PER_DAY = 35;
 export const PRINT_MAX_PRICE = 20;

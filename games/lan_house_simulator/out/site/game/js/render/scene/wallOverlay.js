@@ -1,6 +1,6 @@
-import { cameraForGame, iso } from "../isometric.js?v=6833c3e7603d";
-import { wallEndpoints, canBuildWall } from "../../sim/walls.js?v=6833c3e7603d";
-import { drawInteriorWall, drawInteriorDoor } from "./partitions.js?v=6833c3e7603d";
+import { cameraForGame, iso } from "../isometric.js?v=066569730f10";
+import { wallEndpoints, canBuildWall } from "../../sim/walls.js?v=066569730f10";
+import { drawInteriorWall, drawInteriorDoor } from "./partitions.js?v=066569730f10";
 /** Building overlays stay separate from wall collision and navigation policy. */
 export function drawDoorCandidates(ctx, s, hovered) {
     const cam = cameraForGame(s);

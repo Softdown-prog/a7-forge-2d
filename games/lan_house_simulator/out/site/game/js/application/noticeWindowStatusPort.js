@@ -1,4 +1,4 @@
-import { unreadNotices } from "../sim/notices.js?v=6833c3e7603d";
+import { unreadNotices } from "../sim/notices.js?v=066569730f10";
 export function createNoticeWindowStatusPort(getState) {
     return { snapshot(open) {
             const unread = unreadNotices(getState());

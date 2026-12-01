@@ -1,4 +1,4 @@
-export { directionFromDelta, movementDirection } from "../sim/direction.js?v=6833c3e7603d";
+export { directionFromDelta, movementDirection } from "../sim/direction.js?v=066569730f10";
 const AT_REST = {
     north: "back-right", south: "front-left", east: "front-right", west: "back-left"
 };

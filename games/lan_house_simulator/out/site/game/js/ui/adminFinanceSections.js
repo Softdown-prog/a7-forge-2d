@@ -1,8 +1,8 @@
-import { renderFinancialBalance, renderFinancialBillWatch } from "./financialBalancePanel.js?v=6833c3e7603d";
-import { renderFinancialAdminTotals, renderFinancialAdminActivity } from "./financialAdminOverviewPanel.js?v=6833c3e7603d";
-import { renderMonthlyFinancePanel } from "./monthlyFinancePanel.js?v=6833c3e7603d";
-import { renderPromotionStatus } from "./promotionStatusPanel.js?v=6833c3e7603d";
-import { renderCustomerFeedback } from "./customerFeedbackPanel.js?v=6833c3e7603d";
+import { renderFinancialBalance, renderFinancialBillWatch } from "./financialBalancePanel.js?v=066569730f10";
+import { renderFinancialAdminTotals, renderFinancialAdminActivity } from "./financialAdminOverviewPanel.js?v=066569730f10";
+import { renderMonthlyFinancePanel } from "./monthlyFinancePanel.js?v=066569730f10";
+import { renderPromotionStatus } from "./promotionStatusPanel.js?v=066569730f10";
+import { renderCustomerFeedback } from "./customerFeedbackPanel.js?v=066569730f10";
 export function renderAdminFinanceSummary(options) {
     renderFinancialBalance(options.balance.balance(), options.setText, options.doc);
     if (options.financeTab && options.pageActive("feedback")) {

@@ -1,4 +1,4 @@
-import { paintCrtScene } from "./crtScene.js?v=6833c3e7603d";
+import { paintCrtScene } from "./crtScene.js?v=066569730f10";
 /** Individually owned procedural artwork for the arcade poster. */
 export const arcadePoster = {
     palette: ["#433e68", "#df967b", "#fff0c7"],

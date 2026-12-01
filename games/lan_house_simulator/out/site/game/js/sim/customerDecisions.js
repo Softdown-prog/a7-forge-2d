@@ -1,26 +1,26 @@
 /** customerDecisions.ts: módulo do runtime LHS; lógica executada por minuto do jogo. */
-import { acceptsProduct, merchandiseStock, merchandisePrice, productSpec, productQuality, sellMerchandise } from "./merchandise.js?v=6833c3e7603d";
-import { sessionRevenue } from "./economy.js?v=6833c3e7603d";
-import { computerSeat } from "./route.js?v=6833c3e7603d";
-import { counterQueueCustomers } from "./checkoutQueue.js?v=6833c3e7603d";
-import { purchaseApproach } from "./layout.js?v=6833c3e7603d";
-import { chooseSessionMinutes, selectPurchase, consumePurchase } from "./needs.js?v=6833c3e7603d";
-import { sessionPlan, emergencyRetailChoice, debitVisitorBudget, preferredSessionLength, maxServiceWait, prefersConsole } from "./customerChoices.js?v=6833c3e7603d";
-import { navigableRoute, canTraverseLocalStep } from "./navigation.js?v=6833c3e7603d";
-import { addWaste } from "./services.js?v=6833c3e7603d";
-import { serveDiscCopy } from "./discCopy.js?v=6833c3e7603d";
-import { servePrinting } from "./printService.js?v=6833c3e7603d";
-import { complaintLine } from "./customerDialogue.js?v=6833c3e7603d";
-import { recordCustomerFeedback } from "./customerFeedback.js?v=6833c3e7603d";
-import { recordPaidSession } from "./stationAccounting.js?v=6833c3e7603d";
-import { chooseConsoleSession } from "./consoleService.js?v=6833c3e7603d";
-import { isLinuxPc } from "./linuxQuest.js?v=6833c3e7603d";
-import { gpuGameSpec, gpuGamePlayableOnPc, gpuGameSessionPrice } from "./gpuGames.js?v=6833c3e7603d";
-import { recordGpuGameSession } from "./gpuDemand.js?v=6833c3e7603d";
-import { pcCount, pcPosition, addLog, CLOSING_START_MINUTE, SESSION_FINISH_MINUTE, localMinute } from "./simulationState.js?v=6833c3e7603d";
-import { setTravel } from "./customerMotion.js?v=6833c3e7603d";
-import { chooseAvailablePc, customerSays, sendHome, leaveCounterForPc, queueVisualEvent } from "./customerFlow.js?v=6833c3e7603d";
-import { waitForMultiplayerFriends } from "./multiplayerVisitors.js?v=6833c3e7603d";
+import { acceptsProduct, merchandiseStock, merchandisePrice, productSpec, productQuality, sellMerchandise } from "./merchandise.js?v=066569730f10";
+import { sessionRevenue } from "./economy.js?v=066569730f10";
+import { computerSeat } from "./route.js?v=066569730f10";
+import { counterQueueCustomers } from "./checkoutQueue.js?v=066569730f10";
+import { purchaseApproach } from "./layout.js?v=066569730f10";
+import { chooseSessionMinutes, selectPurchase, consumePurchase } from "./needs.js?v=066569730f10";
+import { sessionPlan, emergencyRetailChoice, debitVisitorBudget, preferredSessionLength, maxServiceWait, prefersConsole } from "./customerChoices.js?v=066569730f10";
+import { navigableRoute, canTraverseLocalStep } from "./navigation.js?v=066569730f10";
+import { addWaste } from "./services.js?v=066569730f10";
+import { serveDiscCopy } from "./discCopy.js?v=066569730f10";
+import { servePrinting } from "./printService.js?v=066569730f10";
+import { complaintLine } from "./customerDialogue.js?v=066569730f10";
+import { recordCustomerFeedback } from "./customerFeedback.js?v=066569730f10";
+import { recordPaidSession } from "./stationAccounting.js?v=066569730f10";
+import { chooseConsoleSession } from "./consoleService.js?v=066569730f10";
+import { isLinuxPc } from "./linuxQuest.js?v=066569730f10";
+import { gpuGameSpec, gpuGamePlayableOnPc, gpuGameSessionPrice } from "./gpuGames.js?v=066569730f10";
+import { recordGpuGameSession } from "./gpuDemand.js?v=066569730f10";
+import { pcCount, pcPosition, addLog, CLOSING_START_MINUTE, SESSION_FINISH_MINUTE, localMinute } from "./simulationState.js?v=066569730f10";
+import { setTravel } from "./customerMotion.js?v=066569730f10";
+import { chooseAvailablePc, customerSays, sendHome, leaveCounterForPc, queueVisualEvent } from "./customerFlow.js?v=066569730f10";
+import { waitForMultiplayerFriends } from "./multiplayerVisitors.js?v=066569730f10";
 export function tryServe(s, c) {
     if (c.stage !== "waiting")
         return;

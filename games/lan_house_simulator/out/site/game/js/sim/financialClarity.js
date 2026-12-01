@@ -1,23 +1,26 @@
-export { INITIAL_CASH } from "./gameDefaults.js?v=6833c3e7603d";
-import { INITIAL_CASH } from "./gameDefaults.js?v=6833c3e7603d";
-import { DAY_MINUTES } from "./types.js?v=6833c3e7603d";
-import { monthlyBills, energyMonthlyEstimate } from "./economy.js?v=6833c3e7603d";
-import { isHistorical, priceIndex, yearFromMinutes } from "./historicalEconomy.js?v=6833c3e7603d";
-import { GAME_END_DAY } from "./mailCalendar.js?v=6833c3e7603d";
+export { INITIAL_CASH } from "./gameDefaults.js?v=066569730f10";
+import { INITIAL_CASH } from "./gameDefaults.js?v=066569730f10";
+import { DAY_MINUTES } from "./types.js?v=066569730f10";
+import { monthlyBills, energyMonthlyEstimate } from "./economy.js?v=066569730f10";
+import { isHistorical, priceIndex, yearFromMinutes } from "./historicalEconomy.js?v=066569730f10";
+import { GAME_END_DAY } from "./mailCalendar.js?v=066569730f10";
+import { bankClosingProvision } from "./bankLoan.js?v=066569730f10";
 /** Apenas leitura dos lançamentos reais, sem alterar dinheiro, RNG ou save. */
 export function financialSnapshot(s) {
     const netResult = s.revenue - s.expenses;
-    const expected = INITIAL_CASH + netResult;
+    const financing = s.bank ? (s.bank.borrowed - s.bank.principalPaid) / 100 : 0;
+    const expected = INITIAL_CASH + netResult + financing;
     return {
         openingCash: INITIAL_CASH, income: s.revenue, outgoing: s.expenses,
         netResult, availableCash: s.cash,
+        ...(financing ? { financing } : {}),
         differenceCents: Math.round((s.cash - expected) * 100),
     };
 }
 export function monthlyClosingSnapshot(s) {
     const dayIndex = Math.floor(Math.max(0, s.totalMinutes) / DAY_MINUTES);
     const daysRemaining = 30 - dayIndex % 30;
-    const provision = monthlyBills(s);
+    const provision = Math.round((monthlyBills(s) + bankClosingProvision(s)) * 100) / 100;
     const cashAfterIfChargedNow = Math.round((s.cash - provision) * 100) / 100;
     return {
         daysRemaining, provision, cashAfterIfChargedNow,

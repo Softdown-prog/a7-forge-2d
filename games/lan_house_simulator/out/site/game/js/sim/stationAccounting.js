@@ -1,4 +1,4 @@
-import { stationPoweredOn } from "./stationPower.js?v=6833c3e7603d";
+import { stationPoweredOn } from "./stationPower.js?v=066569730f10";
 /** A contabilidade segue a estação, independente das peças instaladas. */
 export function emptyStationAccount() {
     return { sessions: 0, vipSessions: 0, sessionRevenue: 0, vipRevenue: 0,

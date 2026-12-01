@@ -1,4 +1,4 @@
-import { iso } from "./isometric.js?v=6833c3e7603d";
+import { iso } from "./isometric.js?v=066569730f10";
 export function workEffectFrame(kind, time) {
     const t = Number.isFinite(time) ? time : 0;
     if (kind === "cleaner") {

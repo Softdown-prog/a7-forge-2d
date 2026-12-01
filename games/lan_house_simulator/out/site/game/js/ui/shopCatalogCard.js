@@ -1,9 +1,9 @@
 /** DOM and cached Canvas previews for the shop catalog, without simulation dependencies. */
-import { drawDiscCopier } from "../render/discCopierArt.js?v=6833c3e7603d";
-import { drawPrinterShop } from "../render/printerArt.js?v=6833c3e7603d";
-import { drawPs1Station } from "../render/ps1Art.js?v=6833c3e7603d";
-import { drawLinuxWorkstationPreview } from "../render/linuxWorkstationPreview.js?v=6833c3e7603d";
-import { iconMarkup, catalogueIcon } from "./presentation.js?v=6833c3e7603d";
+import { drawDiscCopier } from "../render/discCopierArt.js?v=066569730f10";
+import { drawPrinterShop } from "../render/printerArt.js?v=066569730f10";
+import { drawPs1Station } from "../render/ps1Art.js?v=066569730f10";
+import { drawLinuxWorkstationPreview } from "../render/linuxWorkstationPreview.js?v=066569730f10";
+import { iconMarkup, catalogueIcon } from "./presentation.js?v=066569730f10";
 const shopArtwork = new Map();
 export function createShopCatalogCard(item, doc) {
     const card = doc.createElement("article");

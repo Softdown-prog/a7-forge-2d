@@ -1,4 +1,4 @@
-import { iconMarkup } from "./presentation.js?v=6833c3e7603d";
+import { iconMarkup } from "./presentation.js?v=066569730f10";
 export function renderHardwarePanel(view, doc = document) {
     const { index, year, tab, page } = view;
     const element = (tag, className = "", text = "") => {

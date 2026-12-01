@@ -1,4 +1,4 @@
-import { syncPanelChildren } from "./panelChildren.js?v=6833c3e7603d";
+import { syncPanelChildren } from "./panelChildren.js?v=066569730f10";
 export function renderStationLedgerRows(host, port) {
     const currency = (value) => value.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
     const next = document.createElement("tbody");

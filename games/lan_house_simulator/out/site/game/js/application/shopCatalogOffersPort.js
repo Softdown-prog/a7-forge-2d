@@ -1,8 +1,8 @@
-import { shopPrice, furnitureLimit, availablePlacementSlots, nextComputerPlacementIssue } from "../sim/shop.js?v=6833c3e7603d";
-import { linuxMachineSpec } from "../sim/linuxMachines.js?v=6833c3e7603d";
-import { linuxUnlocked } from "../sim/linuxQuest.js?v=6833c3e7603d";
-import { MAX_EXTENSION_LEVEL } from "../sim/room.js?v=6833c3e7603d";
-import { shopPlacementStatus, shopPurchaseButtonText } from "./shopCatalogGuidance.js?v=6833c3e7603d";
+import { shopPrice, furnitureLimit, availablePlacementSlots, nextComputerPlacementIssue } from "../sim/shop.js?v=066569730f10";
+import { linuxMachineSpec } from "../sim/linuxMachines.js?v=066569730f10";
+import { linuxUnlocked } from "../sim/linuxQuest.js?v=066569730f10";
+import { MAX_EXTENSION_LEVEL } from "../sim/room.js?v=066569730f10";
+import { shopPlacementStatus, shopPurchaseButtonText } from "./shopCatalogGuidance.js?v=066569730f10";
 export function createShopCatalogOffersPort(getState, getAvailableAnnexCount) {
     return { snapshot(id) {
             const s = getState();

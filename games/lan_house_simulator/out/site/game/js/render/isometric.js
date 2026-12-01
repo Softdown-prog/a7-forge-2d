@@ -1,5 +1,5 @@
-import { roomBounds } from "../sim/room.js?v=6833c3e7603d";
-import { turnPoint } from "../sim/layout.js?v=6833c3e7603d";
+import { roomBounds } from "../sim/room.js?v=066569730f10";
+import { turnPoint } from "../sim/layout.js?v=066569730f10";
 export function objectCamera(cam, p, w, d, rotation = 0) {
     return rotation ? { ...cam, rotation, pivot: { x: p.x + w / 2, y: p.y + d / 2 } } : cam;
 }

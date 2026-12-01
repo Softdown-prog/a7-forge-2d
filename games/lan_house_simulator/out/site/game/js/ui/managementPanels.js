@@ -149,7 +149,8 @@ export function installManagementPanels(admin, onChange, getYear) {
     ]);
     const finance = $('section-finance');
     mount('finance', [
-        { id: 'balance', label: 'Caixa e contas', nodes: [admin.querySelector('.balance-guide'), $('bill-watch'), ...following($('finance'), finance.querySelector('.finance-usage'))] },
+        { id: 'balance', label: 'Caixa e contas', nodes: [admin.querySelector('.balance-guide'), $('bill-watch'), ...following($('finance'), finance.querySelector('.finance-usage')).filter(node => node.id !== 'angular-bank-panel')] },
+        { id: 'bank', label: 'Banco', nodes: [$('angular-bank-panel')] },
         { id: 'usage', label: 'Ocupação e resultado', nodes: [finance.querySelector('.finance-usage'), $('expansion')] },
         { id: 'events', label: 'Primeira sexta', nodes: [$('first-meetup-panel')] },
         { id: 'promotion', label: 'Divulgação', nodes: [finance.querySelector('.promotion-panel')] },

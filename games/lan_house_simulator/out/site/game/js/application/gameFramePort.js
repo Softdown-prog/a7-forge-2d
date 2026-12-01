@@ -1,9 +1,9 @@
 /** Domain-facing frame operations and transient feedback, without browser or Canvas. */
-import { stepGame } from "../sim/engine.js?v=6833c3e7603d";
-import { GAME_LAST_MINUTE } from "../sim/mailCalendar.js?v=6833c3e7603d";
-import { dispatchFrameEvents } from "./frameEventDispatch.js?v=6833c3e7603d";
-import { createFrameFeedbackPort } from "./frameFeedbackPort.js?v=6833c3e7603d";
-import { consumeNewMail, mailBaseline } from "./mailNotifications.js?v=6833c3e7603d";
+import { stepGame } from "../sim/engine.js?v=066569730f10";
+import { GAME_LAST_MINUTE } from "../sim/mailCalendar.js?v=066569730f10";
+import { dispatchFrameEvents } from "./frameEventDispatch.js?v=066569730f10";
+import { createFrameFeedbackPort } from "./frameFeedbackPort.js?v=066569730f10";
+import { consumeNewMail, mailBaseline } from "./mailNotifications.js?v=066569730f10";
 export function createGameFramePort(getState, audio) {
     const popupQueues = { payments: [], sales: [], speech: [] };
     const feedback = createFrameFeedbackPort(getState, audio, popupQueues);

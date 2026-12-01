@@ -1,13 +1,13 @@
-import { purchaseApproach, vendingMachines, placedObject } from "./layout.js?v=6833c3e7603d";
-import { roomBounds } from "./room.js?v=6833c3e7603d";
-import { consoleFootprints } from "./consoleLayout.js?v=6833c3e7603d";
-import { editableObjects, objectRect } from "./layoutGeometry.js?v=6833c3e7603d";
-import { counterQueueSlot, MAX_COUNTER_QUEUE, CUSTOMER_COLLISION_RADIUS } from "./checkoutQueue.js?v=6833c3e7603d";
-import { navigableRoute } from "./navigation.js?v=6833c3e7603d";
-import { crowdRoute } from "./crowdNavigation.js?v=6833c3e7603d";
-import { layoutGoals } from "./layoutGeometry.js?v=6833c3e7603d";
-import { AISLE_Y } from "./route.js?v=6833c3e7603d";
-import { entrance } from "./simulationState.js?v=6833c3e7603d";
+import { purchaseApproach, vendingMachines, placedObject } from "./layout.js?v=066569730f10";
+import { roomBounds } from "./room.js?v=066569730f10";
+import { consoleFootprints } from "./consoleLayout.js?v=066569730f10";
+import { editableObjects, objectRect } from "./layoutGeometry.js?v=066569730f10";
+import { counterQueueSlot, MAX_COUNTER_QUEUE, CUSTOMER_COLLISION_RADIUS } from "./checkoutQueue.js?v=066569730f10";
+import { navigableRoute } from "./navigation.js?v=066569730f10";
+import { crowdRoute } from "./crowdNavigation.js?v=066569730f10";
+import { layoutGoals } from "./layoutGeometry.js?v=066569730f10";
+import { AISLE_Y } from "./route.js?v=066569730f10";
+import { entrance } from "./simulationState.js?v=066569730f10";
 const cache = new WeakMap();
 /** Encaixes separados para cada atendimento, sem tomar assentos ou lugares do caixa. */
 export function retailQueueSlots(s, item) {

@@ -1,4 +1,4 @@
-import { paintCrtScene } from "./crtScene.js?v=6833c3e7603d";
+import { paintCrtScene } from "./crtScene.js?v=066569730f10";
 /** Individually owned procedural artwork for the terminal poster. */
 export const terminalPoster = {
     palette: ["#244c40", "#bdd48d", "#fff0c9"],

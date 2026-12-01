@@ -1,4 +1,4 @@
-import { gameYear } from "../sim/era.js?v=6833c3e7603d";
+import { gameYear } from "../sim/era.js?v=066569730f10";
 export function createShopCatalogRevisionPort(getState) {
     return { snapshot(category) {
             const s = getState();

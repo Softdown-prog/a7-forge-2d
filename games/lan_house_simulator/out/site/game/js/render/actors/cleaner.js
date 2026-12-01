@@ -1,4 +1,4 @@
-import { ell, shape, segment } from "./rigPrimitives.js?v=6833c3e7603d";
+import { ell, shape, segment } from "./rigPrimitives.js?v=066569730f10";
 export const appearance = {
     style: { shirt: "#368DAD", dark: "#225E7A", highlight: "#8BCBDD", pants: "#345475", hair: "#3D3130", skin: "#DDA57F", trim: "#F0D680" },
     drawHat(detail) {

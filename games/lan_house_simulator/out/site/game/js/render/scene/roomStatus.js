@@ -1,5 +1,5 @@
-import { pcCount } from "../../sim/simulationState.js?v=6833c3e7603d";
-import { SCENE_THEME as theme } from "../theme.js?v=6833c3e7603d";
+import { pcCount } from "../../sim/simulationState.js?v=066569730f10";
+import { SCENE_THEME as theme } from "../theme.js?v=066569730f10";
 /** Internal room status plate (not part of the global HUD). */
 export function drawRoomStatus(ctx, s) {
     ctx.save();

@@ -1,4 +1,4 @@
-import { cameraForGame, iso } from "../isometric.js?v=6833c3e7603d";
+import { cameraForGame, iso } from "../isometric.js?v=066569730f10";
 export function drawServiceAccessOverlay(ctx, s, issues, time) {
     const cam = cameraForGame(s), z = cam.zoom;
     ctx.save();

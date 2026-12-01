@@ -1,5 +1,5 @@
-import { hourlyPriceInsight, hourlyPriceScenarios, energyYearOutlook } from "../sim/pricingInsights.js?v=6833c3e7603d";
-import { allowableHourlyPrice } from "../sim/historicalEconomy.js?v=6833c3e7603d";
+import { hourlyPriceInsight, hourlyPriceScenarios, energyYearOutlook } from "../sim/pricingInsights.js?v=066569730f10";
+import { allowableHourlyPrice } from "../sim/historicalEconomy.js?v=066569730f10";
 export function createPricingInsightsPort(getState) {
     return {
         hourly() {

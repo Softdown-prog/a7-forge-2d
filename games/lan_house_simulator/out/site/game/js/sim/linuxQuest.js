@@ -1,6 +1,6 @@
-import { DAY_MINUTES } from "./types.js?v=6833c3e7603d";
-import { linuxMachineFor, validLinuxMachines } from "./linuxMachines.js?v=6833c3e7603d";
-import { stationUpgradeIssue, stationPowerCount, stationReadyForSessions } from "./stationPower.js?v=6833c3e7603d";
+import { DAY_MINUTES } from "./types.js?v=066569730f10";
+import { linuxMachineFor, validLinuxMachines } from "./linuxMachines.js?v=066569730f10";
+import { stationUpgradeIssue, stationPowerCount, stationReadyForSessions } from "./stationPower.js?v=066569730f10";
 export const LINUX_CONTACT_DAY = 421;
 export const LINUX_AUGUST_DAY = 571;
 export const LINUX_OCTOBER_DAY = 631;

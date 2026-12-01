@@ -1,5 +1,5 @@
-import { iso } from "../../isometric.js?v=6833c3e7603d";
-import { drawActorSprite as drawActor } from "../../actorSprites.js?v=6833c3e7603d";
+import { iso } from "../../isometric.js?v=066569730f10";
+import { drawActorSprite as drawActor } from "../../actorSprites.js?v=066569730f10";
 export function drawScenePostman(ctx, camera, job, t) {
     const motion = job.renderMotion;
     const moving = motion?.moving ?? job.moving;

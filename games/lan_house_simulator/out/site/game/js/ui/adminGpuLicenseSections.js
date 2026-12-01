@@ -1,9 +1,9 @@
-import { renderGpuCatalogPanel } from "./gpuCatalogPanel.js?v=6833c3e7603d";
-import { renderBasicGamesLicenseStatus } from "./basicGamesLicenseStatusPanel.js?v=6833c3e7603d";
-import { renderWindowsLicensePanel } from "./windowsLicensePanel.js?v=6833c3e7603d";
-import { renderClassicGamesCatalog } from "./classicGamesCatalogPanel.js?v=6833c3e7603d";
-import { renderGpuGamesCatalog } from "./gpuGamesCatalogPanel.js?v=6833c3e7603d";
-import { refreshGpuDownloadMeters } from "./gpuDownloadMeters.js?v=6833c3e7603d";
+import { renderGpuCatalogPanel } from "./gpuCatalogPanel.js?v=066569730f10";
+import { renderBasicGamesLicenseStatus } from "./basicGamesLicenseStatusPanel.js?v=066569730f10";
+import { renderWindowsLicensePanel } from "./windowsLicensePanel.js?v=066569730f10";
+import { renderClassicGamesCatalog } from "./classicGamesCatalogPanel.js?v=066569730f10";
+import { renderGpuGamesCatalog } from "./gpuGamesCatalogPanel.js?v=066569730f10";
+import { refreshGpuDownloadMeters } from "./gpuDownloadMeters.js?v=066569730f10";
 export function renderAdminGpuLicenseSections(options) {
     if (options.gpuPcChoice && options.gpuList && options.adminOpen && options.gpuTab && options.gpuChanged())
         renderGpuCatalogPanel(options.gpuPcChoice, options.gpuList, options.gpuCatalog.snapshot(options.selectedGpuIndex()), options.setText, options.doc, options.sync);

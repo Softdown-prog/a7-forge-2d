@@ -1,5 +1,5 @@
-import { wallEndpoints } from "../../sim/walls.js?v=6833c3e7603d";
-import { iso, polygon } from "../isometric.js?v=6833c3e7603d";
+import { wallEndpoints } from "../../sim/walls.js?v=066569730f10";
+import { iso, polygon } from "../isometric.js?v=066569730f10";
 export function drawInteriorWall(ctx, camera, wall, preview = false, allowed = true) {
     const [a, b] = wallEndpoints(wall), height = 78;
     const footA = iso(a, camera), footB = iso(b, camera), topA = iso(a, camera, height), topB = iso(b, camera, height);

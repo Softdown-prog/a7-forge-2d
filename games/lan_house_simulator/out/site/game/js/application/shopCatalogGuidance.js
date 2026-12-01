@@ -1,7 +1,7 @@
-import { annexComputerSlots, availableAnnexComputers } from "../sim/stations.js?v=6833c3e7603d";
-import { linuxMachineSpec } from "../sim/linuxMachines.js?v=6833c3e7603d";
-import { linuxUnlocked } from "../sim/linuxQuest.js?v=6833c3e7603d";
-import { MAX_EXTENSION_LEVEL } from "../sim/room.js?v=6833c3e7603d";
+import { annexComputerSlots, availableAnnexComputers } from "../sim/stations.js?v=066569730f10";
+import { linuxMachineSpec } from "../sim/linuxMachines.js?v=066569730f10";
+import { linuxUnlocked } from "../sim/linuxQuest.js?v=066569730f10";
+import { MAX_EXTENSION_LEVEL } from "../sim/room.js?v=066569730f10";
 /** Explica as compras sem alterar o estado da partida. */
 export function shopPlacementStatus(s, id, placementIssue = null) {
     const cap = 3 + s.expansionLevel * 2;

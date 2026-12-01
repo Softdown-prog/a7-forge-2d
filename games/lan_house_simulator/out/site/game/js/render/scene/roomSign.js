@@ -1,4 +1,4 @@
-import { SCENE_THEME as theme } from "../theme.js?v=6833c3e7603d";
+import { SCENE_THEME as theme } from "../theme.js?v=066569730f10";
 /** Branding plate painted after scene lighting, above depth-sorted furniture. */
 export function drawRoomSign(ctx, camera, w) {
     // Plaqueta de marca na área vazia do fundo: não cobre quadros nem clientes.

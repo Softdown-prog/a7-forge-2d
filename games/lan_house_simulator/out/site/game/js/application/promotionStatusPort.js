@@ -1,5 +1,5 @@
-import { promotionCost, isPromotionActive, promotionCanAttractVisitors, promotionAdmissionMinutesRemaining } from "../sim/promotion.js?v=6833c3e7603d";
-import { GAME_LAST_MINUTE } from "../sim/mailCalendar.js?v=6833c3e7603d";
+import { promotionCost, isPromotionActive, promotionCanAttractVisitors, promotionAdmissionMinutesRemaining } from "../sim/promotion.js?v=066569730f10";
+import { GAME_LAST_MINUTE } from "../sim/mailCalendar.js?v=066569730f10";
 export function createPromotionStatusPort(getState) {
     return { snapshot() {
             const state = getState();

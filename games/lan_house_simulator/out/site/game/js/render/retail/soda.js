@@ -1,4 +1,4 @@
-import { line, rounded } from "./primitives.js?v=6833c3e7603d";
+import { line, rounded } from "./primitives.js?v=066569730f10";
 export const SODA_COLORS = ["#bf6560", "#79a69e", "#d5b366"];
 export function drawSodaCan(c, x, y, color) {
     const shade = c.createLinearGradient(x, 0, x + 12, 0);

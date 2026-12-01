@@ -1,9 +1,9 @@
-import { createAccountClient } from "./accountClient.js?v=6833c3e7603d";
-import { renderCosmeticCard } from "./account/cosmeticCard.js?v=6833c3e7603d";
-import { ensureAccountDialog } from "./account/dialog.js?v=6833c3e7603d";
-import { createCloudSaveController } from "./account/cloudSaves.js?v=6833c3e7603d";
-import { renderHistory } from "./account/history.js?v=6833c3e7603d";
-import { renderDonate } from "./account/donate.js?v=6833c3e7603d";
+import { createAccountClient } from "./accountClient.js?v=066569730f10";
+import { renderCosmeticCard } from "./account/cosmeticCard.js?v=066569730f10";
+import { ensureAccountDialog } from "./account/dialog.js?v=066569730f10";
+import { createCloudSaveController } from "./account/cloudSaves.js?v=066569730f10";
+import { renderHistory } from "./account/history.js?v=066569730f10";
+import { renderDonate } from "./account/donate.js?v=066569730f10";
 const cookiesText = (amount) => amount.toLocaleString("pt-BR") + " Cookies";
 function line(text, cls = "") {
     const node = document.createElement("p");

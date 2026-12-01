@@ -1,39 +1,42 @@
 /** Save validation is kept outside the runtime minute loop to isolate persistence contracts. */
-import { validLcdModels } from "./computerModels.js?v=6833c3e7603d";
-import { validCustomerFeedback } from "./customerFeedback.js?v=6833c3e7603d";
-import { validDiscCopier } from "./discCopy.js?v=6833c3e7603d";
-import { validateObjectPlacements } from "./editableObjects.js?v=6833c3e7603d";
-import { WINDOWS_ERAS } from "./eraCatalog.js?v=6833c3e7603d";
-import { validEraGameLicenses } from "./eraGames.js?v=6833c3e7603d";
-import { validPaidMonthlyBill } from "./financialClarity.js?v=6833c3e7603d";
-import { validFridayMeetupDraft } from "./fridayMeetup.js?v=6833c3e7603d";
-import { validGpuGameDemand } from "./gpuDemand.js?v=6833c3e7603d";
-import { gpuGameSpec, validGpuGameInstallJobs, validGpuGameInstalls, validGpuGameLicenses } from "./gpuGames.js?v=6833c3e7603d";
-import { validHardwareState } from "./hardware.js?v=6833c3e7603d";
-import { validWindowsInstallJobs } from "./windowsInstallation.js?v=6833c3e7603d";
-import { validGpuIds } from "./gpuCatalog.js?v=6833c3e7603d";
-import { GAME_END_DAY, isSporadicMailId } from "./mailCalendar.js?v=6833c3e7603d";
-import { productSpec, validMerchandise } from "./merchandise.js?v=6833c3e7603d";
-import { validMultiplayerVisit } from "./multiplayerVisitors.js?v=6833c3e7603d";
-import { validNightMeetup } from "./nightMeetup.js?v=6833c3e7603d";
-import { validLinuxState } from "./linuxQuest.js?v=6833c3e7603d";
-import { validTopGamesState } from "./topGamesMagazines.js?v=6833c3e7603d";
-import { validTopGamesUnlockMode } from "./topGamesUnlockGate.js?v=6833c3e7603d";
-import { validPostmanDelivery } from "./postmanDelivery.js?v=6833c3e7603d";
-import { validPrinterService } from "./printService.js?v=6833c3e7603d";
-import { validPs2State } from "./ps2.js?v=6833c3e7603d";
-import { validPs2ReleaseMailHistory } from "./ps2ReleaseMail.js?v=6833c3e7603d";
-import { validPs1State } from "./ps1.js?v=6833c3e7603d";
-import { pcCount } from "./simulationState.js?v=6833c3e7603d";
-import { validEmployeeState } from "./staff.js?v=6833c3e7603d";
-import { validStationLedger } from "./stationAccounting.js?v=6833c3e7603d";
-import { validStationPower } from "./stationPower.js?v=6833c3e7603d";
-import { CHAIN_IDS, STORY_IDS } from "./storyEvents.js?v=6833c3e7603d";
-import { DAY_MINUTES } from "./types.js?v=6833c3e7603d";
+import { validLcdModels } from "./computerModels.js?v=066569730f10";
+import { validCustomerFeedback } from "./customerFeedback.js?v=066569730f10";
+import { validDiscCopier } from "./discCopy.js?v=066569730f10";
+import { validateObjectPlacements } from "./editableObjects.js?v=066569730f10";
+import { WINDOWS_ERAS } from "./eraCatalog.js?v=066569730f10";
+import { validEraGameLicenses } from "./eraGames.js?v=066569730f10";
+import { validPaidMonthlyBill } from "./financialClarity.js?v=066569730f10";
+import { validFridayMeetupDraft } from "./fridayMeetup.js?v=066569730f10";
+import { validGpuGameDemand } from "./gpuDemand.js?v=066569730f10";
+import { gpuGameSpec, validGpuGameInstallJobs, validGpuGameInstalls, validGpuGameLicenses } from "./gpuGames.js?v=066569730f10";
+import { validHardwareState } from "./hardware.js?v=066569730f10";
+import { validWindowsInstallJobs } from "./windowsInstallation.js?v=066569730f10";
+import { validGpuIds } from "./gpuCatalog.js?v=066569730f10";
+import { GAME_END_DAY, isSporadicMailId } from "./mailCalendar.js?v=066569730f10";
+import { productSpec, validMerchandise } from "./merchandise.js?v=066569730f10";
+import { validMultiplayerVisit } from "./multiplayerVisitors.js?v=066569730f10";
+import { validNightMeetup } from "./nightMeetup.js?v=066569730f10";
+import { validLinuxState } from "./linuxQuest.js?v=066569730f10";
+import { validTopGamesState } from "./topGamesMagazines.js?v=066569730f10";
+import { validTopGamesUnlockMode } from "./topGamesUnlockGate.js?v=066569730f10";
+import { validPostmanDelivery } from "./postmanDelivery.js?v=066569730f10";
+import { validPrinterService } from "./printService.js?v=066569730f10";
+import { validPs2State } from "./ps2.js?v=066569730f10";
+import { validPs2ReleaseMailHistory } from "./ps2ReleaseMail.js?v=066569730f10";
+import { validPs1State } from "./ps1.js?v=066569730f10";
+import { pcCount } from "./simulationState.js?v=066569730f10";
+import { validEmployeeState } from "./staff.js?v=066569730f10";
+import { validStationLedger } from "./stationAccounting.js?v=066569730f10";
+import { validStationPower } from "./stationPower.js?v=066569730f10";
+import { CHAIN_IDS, STORY_IDS } from "./storyEvents.js?v=066569730f10";
+import { DAY_MINUTES } from "./types.js?v=066569730f10";
+import { validBankAccount } from "./bankLoan.js?v=066569730f10";
 export function isValidSave(value) {
     if (!value || typeof value !== "object")
         return false;
     const v = value;
+    if (!validBankAccount(v.bank, v.totalMinutes ?? NaN))
+        return false;
     const metrics = [v.monthPcUsedMinutes, v.monthPcCapacityMinutes, v.lastMonthPcUsedMinutes,
         v.lastMonthPcCapacityMinutes, v.monthRevenueBase, v.monthExpensesBase, v.lastMonthRevenue, v.lastMonthExpenses];
     return validPostmanDelivery(v) && validLinuxState(v) && validTopGamesState(v) && validTopGamesUnlockMode(v) && validMultiplayerVisit(v) && validFridayMeetupDraft(v) && validNightMeetup(v) && validMerchandise(v) && validCustomerFeedback(v.customerFeedback, v.totalMinutes ?? 0) && validEmployeeState(v) && validStationPower(v) && validWindowsInstallJobs(v) && validPs1State(v) && validPs2State(v) && validPs2ReleaseMailHistory(v) && validPaidMonthlyBill(v.lastPaidMonthlyBill, v) && (v.economyVersion === undefined || v.economyVersion === 2) && validDiscCopier(v) && validPrinterService(v) && validHardwareState(v) && validGpuIds(v.pcGpus) && validGpuGameLicenses(v.licensedGpuGames, v) && validGpuGameInstalls(v.gpuGameInstalls, v) && validGpuGameInstallJobs(v.gpuGameInstallJobs, v) && validGpuGameDemand(v.gpuGameDemand) && validEraGameLicenses(v.licensedEraGames, v) && validLcdModels(v.pcLcdModels) && validStationLedger(v.stationLedger) &&

@@ -1,11 +1,11 @@
-import { pcCount } from "../sim/engine.js?v=6833c3e7603d";
-import { gameYear, WINDOWS_ERAS, installedWindows } from "../sim/era.js?v=6833c3e7603d";
-import { windowsHardwareIssues } from "../sim/hardware.js?v=6833c3e7603d";
-import { stationPoweredOn, stationUpgradeIssue } from "../sim/stationPower.js?v=6833c3e7603d";
-import { windowsInstallProgress } from "../sim/windowsInstallation.js?v=6833c3e7603d";
-import { isLinuxPc } from "../sim/linuxQuest.js?v=6833c3e7603d";
-import { linuxMachineFor, linuxMachineSpec } from "../sim/linuxMachines.js?v=6833c3e7603d";
-import { stationOccupied } from "../sim/computerModels.js?v=6833c3e7603d";
+import { pcCount } from "../sim/engine.js?v=066569730f10";
+import { gameYear, WINDOWS_ERAS, installedWindows } from "../sim/era.js?v=066569730f10";
+import { windowsHardwareIssues } from "../sim/hardware.js?v=066569730f10";
+import { stationPoweredOn, stationUpgradeIssue } from "../sim/stationPower.js?v=066569730f10";
+import { windowsInstallProgress } from "../sim/windowsInstallation.js?v=066569730f10";
+import { isLinuxPc } from "../sim/linuxQuest.js?v=066569730f10";
+import { linuxMachineFor, linuxMachineSpec } from "../sim/linuxMachines.js?v=066569730f10";
+import { stationOccupied } from "../sim/computerModels.js?v=066569730f10";
 export function createWindowsLicensePort(getState) {
     return { rows() {
             const s = getState(), year = gameYear(s);

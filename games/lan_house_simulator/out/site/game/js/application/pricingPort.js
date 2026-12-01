@@ -1,8 +1,8 @@
-import { setHourlyPrice, setProductPrice, productPrice } from "../sim/economy.js?v=6833c3e7603d";
-import { setPrintPrice } from "../sim/printService.js?v=6833c3e7603d";
-import { setDiscCopyPrice } from "../sim/discCopy.js?v=6833c3e7603d";
-import { setPs1HourlyPrice, ps1HourPrice } from "../sim/ps1.js?v=6833c3e7603d";
-import { clampPriceToEra } from "../sim/historicalEconomy.js?v=6833c3e7603d";
+import { setHourlyPrice, setProductPrice, productPrice } from "../sim/economy.js?v=066569730f10";
+import { setPrintPrice } from "../sim/printService.js?v=066569730f10";
+import { setDiscCopyPrice } from "../sim/discCopy.js?v=066569730f10";
+import { setPs1HourlyPrice, ps1HourPrice } from "../sim/ps1.js?v=066569730f10";
+import { clampPriceToEra } from "../sim/historicalEconomy.js?v=066569730f10";
 const invalid = { ok: false, message: "Ajuste de preço inválido." };
 const valid = (direction) => direction === 1 || direction === -1;
 const cents = (value) => Math.round(value * 100) / 100;

@@ -1,8 +1,8 @@
-import { annualHourlyCeiling, isHistorical, sessionPrice, yearFromMinutes } from "../historicalEconomy.js?v=6833c3e7603d";
-import { stationReadyForSessions } from "../stationPower.js?v=6833c3e7603d";
-import { gamePopularityWeight } from "../gamePopularity.js?v=6833c3e7603d";
-import { GPU_GAME_CATALOG, gpuGameSpec } from "./catalog.js?v=6833c3e7603d";
-import { gpuGameEligiblePcs, gpuGamePlayableOnPc } from "./compatibility.js?v=6833c3e7603d";
+import { annualHourlyCeiling, isHistorical, sessionPrice, yearFromMinutes } from "../historicalEconomy.js?v=066569730f10";
+import { stationReadyForSessions } from "../stationPower.js?v=066569730f10";
+import { gamePopularityWeight } from "../gamePopularity.js?v=066569730f10";
+import { GPU_GAME_CATALOG, gpuGameSpec } from "./catalog.js?v=066569730f10";
+import { gpuGameEligiblePcs, gpuGamePlayableOnPc } from "./compatibility.js?v=066569730f10";
 /** Deterministic visitor choice, demand and permitted session surcharge. */
 /** Procura adicional por um jogo GPU efetivamente ofertado hoje.
  * Uma licença sem instalação, PC ligado e compatível não anuncia algo que

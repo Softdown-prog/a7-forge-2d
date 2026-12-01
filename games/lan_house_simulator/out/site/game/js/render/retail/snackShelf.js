@@ -1,6 +1,6 @@
-import { iso, polygon } from "../isometric.js?v=6833c3e7603d";
-import { mixHex } from "../color.js?v=6833c3e7603d";
-import { RETAIL_DISPLAY_CAPACITY, visibleRetailStock, line, rounded, box, face, caption, drawCached } from "./primitives.js?v=6833c3e7603d";
+import { iso, polygon } from "../isometric.js?v=066569730f10";
+import { mixHex } from "../color.js?v=066569730f10";
+import { RETAIL_DISPLAY_CAPACITY, visibleRetailStock, line, rounded, box, face, caption, drawCached } from "./primitives.js?v=066569730f10";
 /** Expositor retrô inspirado nos pacotes coloridos, sem reproduzir marcas registradas.
  * Cada posição corresponde a UM item já disponível no estoque real. */
 const SNACK_COLORWAYS = [

@@ -1,4 +1,4 @@
-import { employeeHired } from "./staff.js?v=6833c3e7603d";
+import { employeeHired } from "./staff.js?v=066569730f10";
 /** Presentação pura dos serviços: não modifica chamados, economia nem saves. */
 export function workProgress(job) {
     if (job.phase !== "working")

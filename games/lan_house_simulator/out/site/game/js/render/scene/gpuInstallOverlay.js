@@ -1,6 +1,6 @@
-import { pcPosition } from "../../sim/engine.js?v=6833c3e7603d";
-import { gpuGameInstallPausedReason } from "../../sim/gpuGames.js?v=6833c3e7603d";
-import { iso } from "../isometric.js?v=6833c3e7603d";
+import { pcPosition } from "../../sim/engine.js?v=066569730f10";
+import { gpuGameInstallPausedReason } from "../../sim/gpuGames.js?v=066569730f10";
+import { iso } from "../isometric.js?v=066569730f10";
 export function drawGpuInstallMarkers(ctx, s, camera, elapsedSeconds) {
     if (!s.gpuGameInstallJobs?.length)
         return;

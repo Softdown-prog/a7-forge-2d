@@ -1,38 +1,39 @@
 /** engine.ts: módulo do runtime LHS; lógica executada por minuto do jogo. */
-export { chooseAvailablePc } from "./customerFlow.js?v=6833c3e7603d";
-export { canCustomerOccupy, EXIT_REACH_DISTANCE } from "./customerMotion.js?v=6833c3e7603d";
-export { addLog, applyResult, CLOSING_START_MINUTE, createGame, dayNumber, displayTime, entrance, LAST_ADMISSION_MINUTE, legacyPcCount, online, pcBroken, pcCount, pcPosition, pcWear, roomWidth } from "./simulationState.js?v=6833c3e7603d";
-import { spawn, spawnDiscWalkIn, spawnPrintWalkIn } from "./customerArrival.js?v=6833c3e7603d";
-import { refreshCounterQueue, sendHome, startStanding } from "./customerFlow.js?v=6833c3e7603d";
-import { advanceCustomer } from "./customerLifecycle.js?v=6833c3e7603d";
-import { EXIT_REACH_DISTANCE } from "./customerMotion.js?v=6833c3e7603d";
-import { scheduleDecisions } from "./decisions.js?v=6833c3e7603d";
-import { DISC_COPIES_PER_DAY, discCopiesToday, discWalkInDue } from "./discCopy.js?v=6833c3e7603d";
-import { demandFactor, energyCostPerMinute, monthlyBills } from "./economy.js?v=6833c3e7603d";
-import { eraGameVisitorMultiplier } from "./eraGames.js?v=6833c3e7603d";
-import { paidMonthlyBillReceipt } from "./financialClarity.js?v=6833c3e7603d";
-import { closeFinancialMonth, recordComputerUtilization } from "./financialReview.js?v=6833c3e7603d";
-import { gpuGameSpec, gpuGameVisitorMultiplier, tickGpuGameInstallations } from "./gpuGames.js?v=6833c3e7603d";
-import { clampPriceToEra, normalizedHourlyPrice } from "./historicalEconomy.js?v=6833c3e7603d";
-import { GAME_LAST_MINUTE } from "./mailCalendar.js?v=6833c3e7603d";
-import { receiveDueOrders } from "./merchandise.js?v=6833c3e7603d";
-import { tickMultiplayerVisitors } from "./multiplayerVisitors.js?v=6833c3e7603d";
-import { tickNeeds } from "./needs.js?v=6833c3e7603d";
-import { advanceNightMeetup, beginNightMeetup, nightScheduledForClosing } from "./nightMeetup.js?v=6833c3e7603d";
-import { reviewNotices } from "./notices.js?v=6833c3e7603d";
-import { tickPostman } from "./postmanDelivery.js?v=6833c3e7603d";
-import { pagesPrintedToday, PRINT_PAGES_PER_DAY, printWalkInDue } from "./printService.js?v=6833c3e7603d";
-import { promotionVisitorMultiplier } from "./promotion.js?v=6833c3e7603d";
-import { ps2EnergyCostPerMinute, ps2HourPrice, ps2StationAvailable } from "./ps2.js?v=6833c3e7603d";
-import { ps1EnergyCostPerMinute, ps1HourPrice, ps1StationAvailable } from "./ps1.js?v=6833c3e7603d";
-import { refreshRetailQueues } from "./retailQueue.js?v=6833c3e7603d";
-import { addWaste, dispatchHiredStaff, tickServices } from "./services.js?v=6833c3e7603d";
-import { addLog, CLOSING_START_MINUTE, dayNumber, entrance, LAST_ADMISSION_MINUTE, localMinute, online, pcCount, random, SESSION_FINISH_MINUTE } from "./simulationState.js?v=6833c3e7603d";
-import { accrueEmployeeDay } from "./staff.js?v=6833c3e7603d";
-import { recordStationMinute } from "./stationAccounting.js?v=6833c3e7603d";
-import { stationReadyForSessions } from "./stationPower.js?v=6833c3e7603d";
-import { storyVisitorMultiplier } from "./storyEvents.js?v=6833c3e7603d";
-import { DAY_MINUTES, SESSION_MINUTES } from "./types.js?v=6833c3e7603d";
+export { chooseAvailablePc } from "./customerFlow.js?v=066569730f10";
+export { canCustomerOccupy, EXIT_REACH_DISTANCE } from "./customerMotion.js?v=066569730f10";
+export { addLog, applyResult, CLOSING_START_MINUTE, createGame, dayNumber, displayTime, entrance, LAST_ADMISSION_MINUTE, legacyPcCount, online, pcBroken, pcCount, pcPosition, pcWear, roomWidth } from "./simulationState.js?v=066569730f10";
+import { spawn, spawnDiscWalkIn, spawnPrintWalkIn } from "./customerArrival.js?v=066569730f10";
+import { refreshCounterQueue, sendHome, startStanding } from "./customerFlow.js?v=066569730f10";
+import { advanceCustomer } from "./customerLifecycle.js?v=066569730f10";
+import { EXIT_REACH_DISTANCE } from "./customerMotion.js?v=066569730f10";
+import { scheduleDecisions } from "./decisions.js?v=066569730f10";
+import { DISC_COPIES_PER_DAY, discCopiesToday, discWalkInDue } from "./discCopy.js?v=066569730f10";
+import { demandFactor, energyCostPerMinute, monthlyBills } from "./economy.js?v=066569730f10";
+import { eraGameVisitorMultiplier } from "./eraGames.js?v=066569730f10";
+import { paidMonthlyBillReceipt } from "./financialClarity.js?v=066569730f10";
+import { closeBankMonth } from "./bankLoan.js?v=066569730f10";
+import { closeFinancialMonth, recordComputerUtilization } from "./financialReview.js?v=066569730f10";
+import { gpuGameSpec, gpuGameVisitorMultiplier, tickGpuGameInstallations } from "./gpuGames.js?v=066569730f10";
+import { clampPriceToEra, normalizedHourlyPrice } from "./historicalEconomy.js?v=066569730f10";
+import { GAME_LAST_MINUTE } from "./mailCalendar.js?v=066569730f10";
+import { receiveDueOrders } from "./merchandise.js?v=066569730f10";
+import { tickMultiplayerVisitors } from "./multiplayerVisitors.js?v=066569730f10";
+import { tickNeeds } from "./needs.js?v=066569730f10";
+import { advanceNightMeetup, beginNightMeetup, nightScheduledForClosing } from "./nightMeetup.js?v=066569730f10";
+import { reviewNotices } from "./notices.js?v=066569730f10";
+import { tickPostman } from "./postmanDelivery.js?v=066569730f10";
+import { pagesPrintedToday, PRINT_PAGES_PER_DAY, printWalkInDue } from "./printService.js?v=066569730f10";
+import { promotionVisitorMultiplier } from "./promotion.js?v=066569730f10";
+import { ps2EnergyCostPerMinute, ps2HourPrice, ps2StationAvailable } from "./ps2.js?v=066569730f10";
+import { ps1EnergyCostPerMinute, ps1HourPrice, ps1StationAvailable } from "./ps1.js?v=066569730f10";
+import { refreshRetailQueues } from "./retailQueue.js?v=066569730f10";
+import { addWaste, dispatchHiredStaff, tickServices } from "./services.js?v=066569730f10";
+import { addLog, CLOSING_START_MINUTE, dayNumber, entrance, LAST_ADMISSION_MINUTE, localMinute, online, pcCount, random, SESSION_FINISH_MINUTE } from "./simulationState.js?v=066569730f10";
+import { accrueEmployeeDay } from "./staff.js?v=066569730f10";
+import { recordStationMinute } from "./stationAccounting.js?v=066569730f10";
+import { stationReadyForSessions } from "./stationPower.js?v=066569730f10";
+import { storyVisitorMultiplier } from "./storyEvents.js?v=066569730f10";
+import { DAY_MINUTES, SESSION_MINUTES } from "./types.js?v=066569730f10";
 function nextDay(s) {
     for (const c of s.customers)
         if (c.stage !== "leaving")
@@ -58,8 +59,11 @@ function nextDay(s) {
         s.energyAccrued = 0;
         s.employeePayrollAccrued = 0;
         s.employeeWorkedDays = { cleaner: 0, technician: 0 };
-        closeFinancialMonth(s);
         addLog(s, "Contas do mês pagas: -R$ " + bill + " (energia R$ " + energy + "; salários R$ " + wages + "; aluguel, internet e manutenção).");
+        const bankPayment = closeBankMonth(s);
+        if (bankPayment)
+            addLog(s, bankPayment.ok ? bankPayment.message : "Banco: parcelas em atraso. Consulte Finanças para regularizar.");
+        closeFinancialMonth(s);
     }
     // A diária do novo dia só entra depois do fechamento mensal anterior.
     accrueEmployeeDay(s);
@@ -225,4 +229,4 @@ export function stepGame(s, deltaMinutes) {
     if (s.totalMinutes >= GAME_LAST_MINUTE)
         s.leftoverMinutes = 0;
 }
-export { isValidSave } from "./saveValidation.js?v=6833c3e7603d";
+export { isValidSave } from "./saveValidation.js?v=066569730f10";

@@ -1,8 +1,8 @@
-import { createGame, dayNumber } from "../sim/engine.js?v=6833c3e7603d";
-import { GAME_LAST_MINUTE } from "../sim/mailCalendar.js?v=6833c3e7603d";
-import { clampPriceToEra } from "../sim/historicalEconomy.js?v=6833c3e7603d";
-import { loadLocalSave, replaceLocalSave, writeLocalSave } from "../sim/localSave.js?v=6833c3e7603d";
-import { serializeSave, parseImportedSave } from "../sim/saveTransfer.js?v=6833c3e7603d";
+import { createGame, dayNumber } from "../sim/engine.js?v=066569730f10";
+import { GAME_LAST_MINUTE } from "../sim/mailCalendar.js?v=066569730f10";
+import { clampPriceToEra } from "../sim/historicalEconomy.js?v=066569730f10";
+import { loadLocalSave, replaceLocalSave, writeLocalSave } from "../sim/localSave.js?v=066569730f10";
+import { serializeSave, parseImportedSave } from "../sim/saveTransfer.js?v=066569730f10";
 export function createGameSessionPort(store, getState) {
     return {
         startup() {

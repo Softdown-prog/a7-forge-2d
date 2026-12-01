@@ -1,4 +1,4 @@
-import { stationPoint } from "./layout.js?v=6833c3e7603d";
+import { stationPoint } from "./layout.js?v=066569730f10";
 /** Âncoras no piso, fora das mesas e do volume da lixeira.
  * A direção do PC é respeitada mesmo após o jogador girar a estação. */
 export function technicianWorkPoint(pc) {

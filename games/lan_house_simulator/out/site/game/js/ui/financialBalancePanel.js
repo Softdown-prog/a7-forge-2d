@@ -8,6 +8,11 @@ export function renderFinancialBalance(view, setText, doc) {
     setText("balance-opening", view.opening);
     setText("balance-income", view.income);
     setText("balance-outgoing", view.outgoing);
+    const financing = doc.getElementById("balance-financing-row");
+    if (financing)
+        financing.hidden = view.financing === null;
+    if (view.financing !== null)
+        setText("balance-financing", view.financing);
     setText("balance-available", view.available);
     const reconciliation = doc.getElementById("balance-reconciliation");
     if (reconciliation) {

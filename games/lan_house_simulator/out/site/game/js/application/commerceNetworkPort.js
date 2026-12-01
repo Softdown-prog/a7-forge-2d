@@ -1,6 +1,6 @@
-import { supplierLevel, wholesaleCost } from "../sim/economy.js?v=6833c3e7603d";
-import { online } from "../sim/engine.js?v=6833c3e7603d";
-import { gameYear, INTERNET_ERAS } from "../sim/era.js?v=6833c3e7603d";
+import { supplierLevel, wholesaleCost } from "../sim/economy.js?v=066569730f10";
+import { online } from "../sim/engine.js?v=066569730f10";
+import { gameYear, INTERNET_ERAS } from "../sim/era.js?v=066569730f10";
 export function createCommerceNetworkPort(getState) {
     return { snapshot() {
             const game = getState();

@@ -1,7 +1,7 @@
-import { shadeHex, parseHex } from "../color.js?v=6833c3e7603d";
-import { isFemaleCostume } from "./femaleRig.js?v=6833c3e7603d";
-import { ell, eye, shape, segment, edgeFor, hairSheen, blush, noseBump, casualHairExtras } from "./rigPrimitives.js?v=6833c3e7603d";
-import { drawNeonHeadset } from "./headset.js?v=6833c3e7603d";
+import { shadeHex, parseHex } from "../color.js?v=066569730f10";
+import { isFemaleCostume } from "./femaleRig.js?v=066569730f10";
+import { ell, eye, shape, segment, edgeFor, hairSheen, blush, noseBump, casualHairExtras } from "./rigPrimitives.js?v=066569730f10";
+import { drawNeonHeadset } from "./headset.js?v=066569730f10";
 /** Shared head paint pass; individual appearances retain control of hair, marks and accessories. */
 export function drawActorHead(ctx, a, detail, seated, consoleSeat, variant, appearance) {
     const { style, headShift, lean, back, sideways, quarter, pose } = detail;

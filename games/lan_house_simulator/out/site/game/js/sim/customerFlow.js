@@ -1,15 +1,15 @@
-import { hardwareSatisfactionBonus } from "./economy.js?v=6833c3e7603d";
-import { AISLE_Y, COUNTER_QUEUE, computerSeat } from "./route.js?v=6833c3e7603d";
-import { counterQueueCustomers, counterQueueSlot, CUSTOMER_COLLISION_RADIUS } from "./checkoutQueue.js?v=6833c3e7603d";
-import { navigableRoute, canTraverseLocalStep } from "./navigation.js?v=6833c3e7603d";
-import { roomBounds } from "./room.js?v=6833c3e7603d";
-import { shouldShowCustomerSpeech, SPEECH_COOLDOWN_MINUTES } from "./customerDialogue.js?v=6833c3e7603d";
-import { crowdRoute } from "./crowdNavigation.js?v=6833c3e7603d";
-import { stationReadyForSessions } from "./stationPower.js?v=6833c3e7603d";
-import { isLinuxPc } from "./linuxQuest.js?v=6833c3e7603d";
-import { gpuGamePlayableOnPc, gpuGameHourlyRate } from "./gpuGames.js?v=6833c3e7603d";
-import { pcCount, entrance, pcPosition } from "./simulationState.js?v=6833c3e7603d";
-import { setTravel, moveRoute } from "./customerMotion.js?v=6833c3e7603d";
+import { hardwareSatisfactionBonus } from "./economy.js?v=066569730f10";
+import { AISLE_Y, COUNTER_QUEUE, computerSeat } from "./route.js?v=066569730f10";
+import { counterQueueCustomers, counterQueueSlot, CUSTOMER_COLLISION_RADIUS } from "./checkoutQueue.js?v=066569730f10";
+import { navigableRoute, canTraverseLocalStep } from "./navigation.js?v=066569730f10";
+import { roomBounds } from "./room.js?v=066569730f10";
+import { shouldShowCustomerSpeech, SPEECH_COOLDOWN_MINUTES } from "./customerDialogue.js?v=066569730f10";
+import { crowdRoute } from "./crowdNavigation.js?v=066569730f10";
+import { stationReadyForSessions } from "./stationPower.js?v=066569730f10";
+import { isLinuxPc } from "./linuxQuest.js?v=066569730f10";
+import { gpuGamePlayableOnPc, gpuGameHourlyRate } from "./gpuGames.js?v=066569730f10";
+import { pcCount, entrance, pcPosition } from "./simulationState.js?v=066569730f10";
+import { setTravel, moveRoute } from "./customerMotion.js?v=066569730f10";
 export function startStanding(c, wantsSnack) {
     c.stage = "standing";
     c.poseMinutes = 0;

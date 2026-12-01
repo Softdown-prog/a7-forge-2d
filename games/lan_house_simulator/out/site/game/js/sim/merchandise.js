@@ -1,6 +1,6 @@
-import { DAY_MINUTES } from './types.js?v=6833c3e7603d';
-import { isHistorical, priceIndex, yearFromMinutes } from './historicalEconomy.js?v=6833c3e7603d';
-import { GAME_LAST_MINUTE } from './mailCalendar.js?v=6833c3e7603d';
+import { DAY_MINUTES } from './types.js?v=066569730f10';
+import { isHistorical, priceIndex, yearFromMinutes } from './historicalEconomy.js?v=066569730f10';
+import { GAME_LAST_MINUTE } from './mailCalendar.js?v=066569730f10';
 /** Category IDs remain the equipment/queue IDs and the three legacy stock keys. */
 export const PRODUCTS = [
     { id: 'soda', name: 'Refrigerante da casa', category: 'soda', year: 1998, price: 1.5, packCost: 7, pack: 10, color: '#bf6560', relief: 55 },

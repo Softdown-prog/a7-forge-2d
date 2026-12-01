@@ -1,5 +1,5 @@
-import { addLog } from "./simulationState.js?v=6833c3e7603d";
-import { scoreKnockoutMinute, validKnockoutBracket, awardNightKnockoutTrophy } from "./nightKnockout.js?v=6833c3e7603d";
+import { addLog } from "./simulationState.js?v=066569730f10";
+import { scoreKnockoutMinute, validKnockoutBracket, awardNightKnockoutTrophy } from "./nightKnockout.js?v=066569730f10";
 const cents = (v) => Math.round(v * 100) / 100;
 export function selectNightTournament(s, format) {
     const d = s.fridayMeetupDraft;

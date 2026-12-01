@@ -1,8 +1,8 @@
 /** Independent ornamental menu sample. Never mutates or advances the player's active save.
  * Creation belongs to the application layer, not the DOM presentation module.
  */
-import { createGame, pcPosition } from "../sim/engine.js?v=6833c3e7603d";
-import { computerSeat } from "../sim/route.js?v=6833c3e7603d";
+import { createGame, pcPosition } from "../sim/engine.js?v=066569730f10";
+import { computerSeat } from "../sim/route.js?v=066569730f10";
 export function createMenuScenePreview() {
     const sample = createGame(98);
     sample.customers = [0, 1].map(i => {

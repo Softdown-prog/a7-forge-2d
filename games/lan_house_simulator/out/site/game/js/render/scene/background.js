@@ -1,12 +1,12 @@
-import { SCENE_THEME as theme } from "../theme.js?v=6833c3e7603d";
-import { contextScale } from "../sceneSurface.js?v=6833c3e7603d";
-import { cosmeticAvailable } from "../../sim/premiumCosmetics.js?v=6833c3e7603d";
-import { yearFromMinutes } from "../../sim/historicalEconomy.js?v=6833c3e7603d";
-import { drawVignette } from "../lighting.js?v=6833c3e7603d";
-import { drawRoomFloor } from "./floor.js?v=6833c3e7603d";
-import { drawRoomWalls } from "./walls.js?v=6833c3e7603d";
-import { drawRoomDecor } from "./decor.js?v=6833c3e7603d";
-import { drawExtraPosters } from "./furnitureArt.js?v=6833c3e7603d";
+import { SCENE_THEME as theme } from "../theme.js?v=066569730f10";
+import { contextScale } from "../sceneSurface.js?v=066569730f10";
+import { cosmeticAvailable } from "../../sim/premiumCosmetics.js?v=066569730f10";
+import { yearFromMinutes } from "../../sim/historicalEconomy.js?v=066569730f10";
+import { drawVignette } from "../lighting.js?v=066569730f10";
+import { drawRoomFloor } from "./floor.js?v=066569730f10";
+import { drawRoomWalls } from "./walls.js?v=066569730f10";
+import { drawRoomDecor } from "./decor.js?v=066569730f10";
+import { drawExtraPosters } from "./furnitureArt.js?v=066569730f10";
 /** Paint only the static room layer, in the same order as the uncached renderer. */
 export function paintRoomBackground(ctx, s, camera, bounds, w, h) {
     const sky = ctx.createLinearGradient(0, 0, 0, h);

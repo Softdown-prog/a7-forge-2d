@@ -1,5 +1,5 @@
-import { pcCount } from "../sim/engine.js?v=6833c3e7603d";
-import { stationOccupied } from "../sim/computerModels.js?v=6833c3e7603d";
+import { pcCount } from "../sim/engine.js?v=066569730f10";
+import { stationOccupied } from "../sim/computerModels.js?v=066569730f10";
 export function createStationRevisionPort(getState) {
     return { snapshot(year) {
             const s = getState();

@@ -1,5 +1,5 @@
-import { DAY_MINUTES } from "./types.js?v=6833c3e7603d";
-import { pcCount } from "./simulationState.js?v=6833c3e7603d";
+import { DAY_MINUTES } from "./types.js?v=066569730f10";
+import { pcCount } from "./simulationState.js?v=066569730f10";
 /** Contabiliza um minuto real da simulação — minutos-PC usados/capacidade instalada.
  * A capacidade é acumulada a cada minuto, sem supor que a quantidade de PCs
  * permaneceu constante durante ampliações no meio do mês. */

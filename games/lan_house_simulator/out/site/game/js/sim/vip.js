@@ -1,4 +1,4 @@
-import { DAY_MINUTES } from "./types.js?v=6833c3e7603d";
+import { DAY_MINUTES } from "./types.js?v=066569730f10";
 /** Perfil determinístico, independente do RNG de movimento e dos frames do renderer. */
 export function isVip(customer) { return customer.vip === true; }
 export function vipArrivalEligible(s, visitorId) {

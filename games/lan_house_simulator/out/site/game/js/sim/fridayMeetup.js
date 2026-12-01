@@ -1,11 +1,11 @@
-import { gameYear } from "./eraCatalog.js?v=6833c3e7603d";
-import { GAME_END_DAY } from "./mailCalendar.js?v=6833c3e7603d";
-import { ERIC_MULTIPLAYER_GAME_ID, multiplayerEligiblePcs } from "./eraGames.js?v=6833c3e7603d";
-import { entrance, pcPosition } from "./simulationState.js?v=6833c3e7603d";
-import { computerSeat } from "./route.js?v=6833c3e7603d";
-import { navigableRoute } from "./navigation.js?v=6833c3e7603d";
-import { isReserved } from "./customerFlow.js?v=6833c3e7603d";
-import { campaignDate, currentCampaignDay, nextFridayDay, weekdayIndex } from "./campaignWeek.js?v=6833c3e7603d";
+import { gameYear } from "./eraCatalog.js?v=066569730f10";
+import { GAME_END_DAY } from "./mailCalendar.js?v=066569730f10";
+import { ERIC_MULTIPLAYER_GAME_ID, multiplayerEligiblePcs } from "./eraGames.js?v=066569730f10";
+import { entrance, pcPosition } from "./simulationState.js?v=066569730f10";
+import { computerSeat } from "./route.js?v=066569730f10";
+import { navigableRoute } from "./navigation.js?v=066569730f10";
+import { isReserved } from "./customerFlow.js?v=066569730f10";
+import { campaignDate, currentCampaignDay, nextFridayDay, weekdayIndex } from "./campaignWeek.js?v=066569730f10";
 export function firstFridayEligibility(s) {
     const friday = nextFridayDay(currentCampaignDay(s));
     const pcs = multiplayerEligiblePcs(s).filter(pc => !isReserved(s, pc) &&

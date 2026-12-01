@@ -1,5 +1,5 @@
-import { DAY_MINUTES } from "./types.js?v=6833c3e7603d";
-import { yearFromMinutes, priceIndex } from "./historicalEconomy.js?v=6833c3e7603d";
+import { DAY_MINUTES } from "./types.js?v=066569730f10";
+import { yearFromMinutes, priceIndex } from "./historicalEconomy.js?v=066569730f10";
 export const DISC_COPIER_YEAR = 2001;
 export const DISC_COPIER_COST = 900;
 export const DISC_COPIES_PER_DAY = 24;

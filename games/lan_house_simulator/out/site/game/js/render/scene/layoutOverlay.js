@@ -1,13 +1,13 @@
-import { merchandiseDisplay } from "../merchandiseDisplay.js?v=6833c3e7603d";
-import { editableObjects, objectCorners, layoutPlacementIssue } from "../../sim/editableObjects.js?v=6833c3e7603d";
-import { online } from "../../sim/simulationState.js?v=6833c3e7603d";
-import { cameraForGame, iso, polygon, objectCamera } from "../isometric.js?v=6833c3e7603d";
-import { drawComputerDesk } from "./stations/computer.js?v=6833c3e7603d";
-import { drawCounterSurface } from "./stations/counter.js?v=6833c3e7603d";
-import { drawSnackShelf, drawVendingMachine } from "../retailArt.js?v=6833c3e7603d";
-import { drawTrashBin } from "./trashBin.js?v=6833c3e7603d";
-import { drawWallPoster } from "../posterArt.js?v=6833c3e7603d";
-import { drawPurchasedFurniture } from "./furnitureArt.js?v=6833c3e7603d";
+import { merchandiseDisplay } from "../merchandiseDisplay.js?v=066569730f10";
+import { editableObjects, objectCorners, layoutPlacementIssue } from "../../sim/editableObjects.js?v=066569730f10";
+import { online } from "../../sim/simulationState.js?v=066569730f10";
+import { cameraForGame, iso, polygon, objectCamera } from "../isometric.js?v=066569730f10";
+import { drawComputerDesk } from "./stations/computer.js?v=066569730f10";
+import { drawCounterSurface } from "./stations/counter.js?v=066569730f10";
+import { drawSnackShelf, drawVendingMachine } from "../retailArt.js?v=066569730f10";
+import { drawTrashBin } from "./trashBin.js?v=066569730f10";
+import { drawWallPoster } from "../posterArt.js?v=066569730f10";
+import { drawPurchasedFurniture } from "./furnitureArt.js?v=066569730f10";
 /** Edit-mode interaction overlay. Drawing and placement validation remain separate. */
 export function drawLayoutOverlay(ctx, s, selected, draft, time) {
     const cam = cameraForGame(s);

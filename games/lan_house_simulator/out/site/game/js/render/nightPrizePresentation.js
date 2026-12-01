@@ -1,7 +1,7 @@
-export { nightPrizePresentation, prizeAmountText } from "../application/nightPresentation.js?v=6833c3e7603d";
-import { SCENE_WIDTH, SCENE_HEIGHT } from "./sceneSurface.js?v=6833c3e7603d";
-import { nightPrizePresentation, prizeAmountText } from "../application/nightPresentation.js?v=6833c3e7603d";
-import { iso } from "./isometric.js?v=6833c3e7603d";
+export { nightPrizePresentation, prizeAmountText } from "../application/nightPresentation.js?v=066569730f10";
+import { SCENE_WIDTH, SCENE_HEIGHT } from "./sceneSurface.js?v=066569730f10";
+import { nightPrizePresentation, prizeAmountText } from "../application/nightPresentation.js?v=066569730f10";
+import { iso } from "./isometric.js?v=066569730f10";
 /** Medalha e comprovante presos à posição do verdadeiro vencedor no Canvas.
  * A posição acompanha o cliente enquanto ele deixa o estabelecimento.
  */

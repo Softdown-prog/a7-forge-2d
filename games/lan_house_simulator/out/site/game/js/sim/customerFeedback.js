@@ -1,4 +1,4 @@
-import { DAY_MINUTES } from "./types.js?v=6833c3e7603d";
+import { DAY_MINUTES } from "./types.js?v=066569730f10";
 export const CUSTOMER_FEEDBACK_LIMIT = 24;
 export const FEEDBACK_REASONS = {
     preco: "Preço", equipamentos: "Equipamentos", jogos: "Jogos",

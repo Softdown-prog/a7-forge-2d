@@ -1,6 +1,6 @@
-import { drawActor } from "../render/actorArt.js?v=6833c3e7603d";
-import { drawVipAquarium } from "../render/aquariumArt.js?v=6833c3e7603d";
-import { drawPixelClock } from "../render/pixelClockArt.js?v=6833c3e7603d";
+import { drawActor } from "../render/actorArt.js?v=066569730f10";
+import { drawVipAquarium } from "../render/aquariumArt.js?v=066569730f10";
+import { drawPixelClock } from "../render/pixelClockArt.js?v=066569730f10";
 /** Miniaturas reais, feitas uma vez com o renderizador procedural.
  * São bitmaps pequenos e não iniciam animações nem repintura da UI a cada frame. */
 const thumbnails = new Map();

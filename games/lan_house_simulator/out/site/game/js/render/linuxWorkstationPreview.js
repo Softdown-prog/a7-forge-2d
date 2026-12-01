@@ -1,4 +1,4 @@
-import { drawRetroComputer } from "./retroComputer.js?v=6833c3e7603d";
+import { drawRetroComputer } from "./retroComputer.js?v=066569730f10";
 export function drawLinuxWorkstationPreview(ctx, id) {
     const { width, height } = ctx.canvas;
     ctx.save();

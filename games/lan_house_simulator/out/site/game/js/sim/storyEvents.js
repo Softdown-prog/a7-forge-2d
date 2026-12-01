@@ -1,14 +1,14 @@
-import { DAY_MINUTES } from "./types.js?v=6833c3e7603d";
-import { hasPlayableGpuGame } from "./gpuGames.js?v=6833c3e7603d";
-import { CHAIN_IDS, LEGACY_CHAIN_IDS } from "./stories/types.js?v=6833c3e7603d";
-import { STORIES } from "./stories/catalog.js?v=6833c3e7603d";
-import { applyStoryImpact, storyCost } from "./stories/economics.js?v=6833c3e7603d";
-import { LEGACY_STORIES } from "./stories/legacy.js?v=6833c3e7603d";
-import { FOLLOWUP_LABELS, FOLLOWUP_KEYS, PERSISTENT_ESCALATIONS } from "./stories/followups.js?v=6833c3e7603d";
+import { DAY_MINUTES } from "./types.js?v=066569730f10";
+import { hasPlayableGpuGame } from "./gpuGames.js?v=066569730f10";
+import { CHAIN_IDS, LEGACY_CHAIN_IDS } from "./stories/types.js?v=066569730f10";
+import { STORIES } from "./stories/catalog.js?v=066569730f10";
+import { applyStoryImpact, storyCost } from "./stories/economics.js?v=066569730f10";
+import { LEGACY_STORIES } from "./stories/legacy.js?v=066569730f10";
+import { FOLLOWUP_LABELS, FOLLOWUP_KEYS, PERSISTENT_ESCALATIONS } from "./stories/followups.js?v=066569730f10";
 // Preserve the public API and the serialized IDs consumed by existing game saves.
-export { STORY_IDS, LEGACY_CHAIN_IDS, CHAIN_IDS } from "./stories/types.js?v=6833c3e7603d";
-export { STORIES } from "./stories/catalog.js?v=6833c3e7603d";
-export { storyVisitorMultiplier } from "./stories/economics.js?v=6833c3e7603d";
+export { STORY_IDS, LEGACY_CHAIN_IDS, CHAIN_IDS } from "./stories/types.js?v=066569730f10";
+export { STORIES } from "./stories/catalog.js?v=066569730f10";
+export { storyVisitorMultiplier } from "./stories/economics.js?v=066569730f10";
 const chainDefinition = (id) => isStoryId(id) ? STORIES[id] : LEGACY_STORIES[id];
 export const isChainId = (id) => CHAIN_IDS.includes(id);
 export function registerLegacyStory(s, id, choiceId, choiceLabel) {

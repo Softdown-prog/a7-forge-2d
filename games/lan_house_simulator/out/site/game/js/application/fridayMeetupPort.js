@@ -1,10 +1,10 @@
 /** Night planning and report projections. Queries and commands always use the active campaign. */
-import { campaignDate, currentCampaignDay } from "../sim/campaignWeek.js?v=6833c3e7603d";
-import { cancelFridayMeetupDraft, draftFridayMeetup, firstFridayEligibility } from "../sim/fridayMeetup.js?v=6833c3e7603d";
-import { knockoutCurrentMatch } from "../sim/nightKnockout.js?v=6833c3e7603d";
-import { confirmFridayMeetup } from "../sim/nightMeetup.js?v=6833c3e7603d";
-import { selectNightTournament, tournamentStandings } from "../sim/nightTournament.js?v=6833c3e7603d";
-import { summarizeNightTrophies } from "../sim/nightTrophyStats.js?v=6833c3e7603d";
+import { campaignDate, currentCampaignDay } from "../sim/campaignWeek.js?v=066569730f10";
+import { cancelFridayMeetupDraft, draftFridayMeetup, firstFridayEligibility } from "../sim/fridayMeetup.js?v=066569730f10";
+import { knockoutCurrentMatch } from "../sim/nightKnockout.js?v=066569730f10";
+import { confirmFridayMeetup } from "../sim/nightMeetup.js?v=066569730f10";
+import { selectNightTournament, tournamentStandings } from "../sim/nightTournament.js?v=066569730f10";
+import { summarizeNightTrophies } from "../sim/nightTrophyStats.js?v=066569730f10";
 function trophySnapshot(state) {
     const trophies = state.nightTournamentTrophies ?? [], stats = summarizeNightTrophies(trophies);
     return { signature: trophies.map(t => t.fridayDay + ":" + t.winnerId + ":" + t.participants).join("|"), total: trophies.length,

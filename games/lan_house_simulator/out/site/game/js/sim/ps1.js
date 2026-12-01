@@ -1,13 +1,13 @@
-import { availablePlacementSlots, furnitureSlots, shopPrice } from "./shop.js?v=6833c3e7603d";
-import { validateObjectPlacements } from "./editableObjects.js?v=6833c3e7603d";
-import { layoutGoals } from "./layoutGeometry.js?v=6833c3e7603d";
-import { navigableRoute } from "./navigation.js?v=6833c3e7603d";
-import { entrance } from "./simulationState.js?v=6833c3e7603d";
-import { validPs2State } from "./ps2.js?v=6833c3e7603d";
-import { annualHourlyCeiling, isHistorical, yearFromMinutes, priceIndex } from "./historicalEconomy.js?v=6833c3e7603d";
-import { consolePoint, consoleSeat, consoleApproach } from "./consoleLayout.js?v=6833c3e7603d";
-import { roomBounds } from "./room.js?v=6833c3e7603d";
-import { topGamesCanBuy } from "./topGamesUnlockGate.js?v=6833c3e7603d";
+import { availablePlacementSlots, furnitureSlots, shopPrice } from "./shop.js?v=066569730f10";
+import { validateObjectPlacements } from "./editableObjects.js?v=066569730f10";
+import { layoutGoals } from "./layoutGeometry.js?v=066569730f10";
+import { navigableRoute } from "./navigation.js?v=066569730f10";
+import { entrance } from "./simulationState.js?v=066569730f10";
+import { validPs2State } from "./ps2.js?v=066569730f10";
+import { annualHourlyCeiling, isHistorical, yearFromMinutes, priceIndex } from "./historicalEconomy.js?v=066569730f10";
+import { consolePoint, consoleSeat, consoleApproach } from "./consoleLayout.js?v=066569730f10";
+import { roomBounds } from "./room.js?v=066569730f10";
+import { topGamesCanBuy } from "./topGamesUnlockGate.js?v=066569730f10";
 /** Marco de design: mistura das antigas locadoras de console com lan houses. */
 export const PS1_UNLOCK_YEAR = 2002;
 export const PS1_MAX_STATIONS = 3;

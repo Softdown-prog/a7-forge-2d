@@ -1,7 +1,7 @@
-import { iso } from "./isometric.js?v=6833c3e7603d";
-import { line } from "./posters/primitives.js?v=6833c3e7603d";
-import { posterFor } from "./posters/registry.js?v=6833c3e7603d";
-export { POSTER_KINDS } from "./posters/registry.js?v=6833c3e7603d";
+import { iso } from "./isometric.js?v=066569730f10";
+import { line } from "./posters/primitives.js?v=066569730f10";
+import { posterFor } from "./posters/registry.js?v=066569730f10";
+export { POSTER_KINDS } from "./posters/registry.js?v=066569730f10";
 export const POSTER_WIDTH = 96, POSTER_HEIGHT = 112;
 /** Original vector illustrations and lettering, painted by the game itself. */
 export function drawPosterPlate(c, kind) {

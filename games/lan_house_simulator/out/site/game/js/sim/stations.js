@@ -1,9 +1,9 @@
-export { ANNEX_PC_COST, annexComputerPosition, annexComputerSlots, availableAnnexComputers, validAnnexComputers } from "./stationLayout.js?v=6833c3e7603d";
-import { fixedLayoutObjects, layoutPlacementIssue, objectTouchesCustomer } from "./layoutGeometry.js?v=6833c3e7603d";
-import { navigableRoute } from "./navigation.js?v=6833c3e7603d";
-import { computerSeat, counterQueue } from "./route.js?v=6833c3e7603d";
-import { emptyStationAccount } from "./stationAccounting.js?v=6833c3e7603d";
-import { ANNEX_PC_COST, annexComputerSlots, availableAnnexComputers } from "./stationLayout.js?v=6833c3e7603d";
+export { ANNEX_PC_COST, annexComputerPosition, annexComputerSlots, availableAnnexComputers, validAnnexComputers } from "./stationLayout.js?v=066569730f10";
+import { fixedLayoutObjects, layoutPlacementIssue, objectTouchesCustomer } from "./layoutGeometry.js?v=066569730f10";
+import { navigableRoute } from "./navigation.js?v=066569730f10";
+import { computerSeat, counterQueue } from "./route.js?v=066569730f10";
+import { emptyStationAccount } from "./stationAccounting.js?v=066569730f10";
+import { ANNEX_PC_COST, annexComputerSlots, availableAnnexComputers } from "./stationLayout.js?v=066569730f10";
 export function installAnnexComputer(s, slotId) {
     if (!availableAnnexComputers(s).some(slot => slot.id === slotId))
         return { ok: false, message: "Posição de PC indisponível nesta ampliação." };

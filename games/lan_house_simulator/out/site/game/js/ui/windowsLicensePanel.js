@@ -1,4 +1,4 @@
-import { syncPanelChildren } from "./panelChildren.js?v=6833c3e7603d";
+import { syncPanelChildren } from "./panelChildren.js?v=066569730f10";
 export function renderWindowsLicensePanel(panel, port) {
     const next = document.createElement("div");
     for (const row of port.rows()) {

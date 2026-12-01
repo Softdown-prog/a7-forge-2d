@@ -1,9 +1,9 @@
-import { linuxMachineSpec } from "../linuxMachines.js?v=6833c3e7603d";
-import { DISC_COPIER_COST } from "../discCopy.js?v=6833c3e7603d";
-import { PRINTER_COST } from "../printService.js?v=6833c3e7603d";
-import { ANNEX_PC_COST } from "../stations.js?v=6833c3e7603d";
-import { WALL_COST } from "../walls.js?v=6833c3e7603d";
-import { expansionPrice } from "../room.js?v=6833c3e7603d";
+import { linuxMachineSpec } from "../linuxMachines.js?v=066569730f10";
+import { DISC_COPIER_COST } from "../discCopy.js?v=066569730f10";
+import { PRINTER_COST } from "../printService.js?v=066569730f10";
+import { ANNEX_PC_COST } from "../stations.js?v=066569730f10";
+import { WALL_COST } from "../walls.js?v=066569730f10";
+import { expansionPrice } from "../room.js?v=066569730f10";
 export function shopPrice(s, id) {
     if (linuxMachineSpec(id))
         return linuxMachineSpec(id).cost;

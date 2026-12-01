@@ -1,7 +1,7 @@
-import { iso, polygon } from "../isometric.js?v=6833c3e7603d";
-import { cosmeticAvailable } from "../../sim/premiumCosmetics.js?v=6833c3e7603d";
-import { yearFromMinutes } from "../../sim/historicalEconomy.js?v=6833c3e7603d";
-import { drawNeonOpenSign, neonOpenLit } from "../neonOpenArt.js?v=6833c3e7603d";
+import { iso, polygon } from "../isometric.js?v=066569730f10";
+import { cosmeticAvailable } from "../../sim/premiumCosmetics.js?v=066569730f10";
+import { yearFromMinutes } from "../../sim/historicalEconomy.js?v=066569730f10";
+import { drawNeonOpenSign, neonOpenLit } from "../neonOpenArt.js?v=066569730f10";
 /** Physical entrance threshold and optional illuminated welcome sign. */
 export function drawEntryMarker(ctx, camera, s) {
     // Somente limiar de entrada dentro do salão; não há rua, fachada externa ou chuva.

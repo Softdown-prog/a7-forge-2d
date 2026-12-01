@@ -1,9 +1,9 @@
-import { GPU_CATALOG, installedGpu } from "../gpu.js?v=6833c3e7603d";
-import { WINDOWS_ERAS, installedWindows } from "../eraCatalog.js?v=6833c3e7603d";
-import { isLinuxPc } from "../linuxQuest.js?v=6833c3e7603d";
-import { isHistorical, yearFromMinutes } from "../historicalEconomy.js?v=6833c3e7603d";
-import { stationPowerCount } from "../stationPower.js?v=6833c3e7603d";
-import { GPU_GAME_CATALOG, gpuGameSpec } from "./catalog.js?v=6833c3e7603d";
+import { GPU_CATALOG, installedGpu } from "../gpu.js?v=066569730f10";
+import { WINDOWS_ERAS, installedWindows } from "../eraCatalog.js?v=066569730f10";
+import { isLinuxPc } from "../linuxQuest.js?v=066569730f10";
+import { isHistorical, yearFromMinutes } from "../historicalEconomy.js?v=066569730f10";
+import { stationPowerCount } from "../stationPower.js?v=066569730f10";
+import { GPU_GAME_CATALOG, gpuGameSpec } from "./catalog.js?v=066569730f10";
 /** Saved installations, station hardware and executable game entitlement. */
 /** Jogos implicitamente instalados em saves antigos até a primeira edição. */
 export function gpuGameInstalledOnPc(s, index, id) {

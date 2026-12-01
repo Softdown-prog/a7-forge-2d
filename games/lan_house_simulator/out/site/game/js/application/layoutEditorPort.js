@@ -1,7 +1,7 @@
-import { editableObjects, layoutPlacementIssue, layoutRemovalIssue, moveLayoutObject, removeLayoutObject } from "../sim/editableObjects.js?v=6833c3e7603d";
-import { removablePartitions, removePartition, wallEndpoints } from "../sim/walls.js?v=6833c3e7603d";
-import { furnitureSlots } from "../sim/shop.js?v=6833c3e7603d";
-import { roomBounds } from "../sim/room.js?v=6833c3e7603d";
+import { editableObjects, layoutPlacementIssue, layoutRemovalIssue, moveLayoutObject, removeLayoutObject } from "../sim/editableObjects.js?v=066569730f10";
+import { removablePartitions, removePartition, wallEndpoints } from "../sim/walls.js?v=066569730f10";
+import { furnitureSlots } from "../sim/shop.js?v=066569730f10";
+import { roomBounds } from "../sim/room.js?v=066569730f10";
 export function createLayoutEditorPort(getState, cameraForState) {
     return {
         objects: () => editableObjects(getState()),

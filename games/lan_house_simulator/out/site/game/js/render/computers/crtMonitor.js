@@ -1,6 +1,6 @@
-import { iso, polygon } from "../isometric.js?v=6833c3e7603d";
-import { drawPcScreenActivity } from "../pcScreenActivities.js?v=6833c3e7603d";
-import { raisedBox, path, plane, round } from "./primitives.js?v=6833c3e7603d";
+import { iso, polygon } from "../isometric.js?v=066569730f10";
+import { drawPcScreenActivity } from "../pcScreenActivities.js?v=066569730f10";
+import { raisedBox, path, plane, round } from "./primitives.js?v=066569730f10";
 export function drawCrtMonitor(c, cam, p, a) {
     const { tier, mode, pulse } = a, z = cam.zoom;
     const mx = p.x + .22, my = p.y - .05, mw = .46, md = .36, mz = 36, mh = 39;

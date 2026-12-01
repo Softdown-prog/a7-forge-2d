@@ -1,6 +1,6 @@
-import { chooseDecision } from "../sim/decisions.js?v=6833c3e7603d";
-import { readNotice, hireContentProgrammer, reviewNotices } from "../sim/notices.js?v=6833c3e7603d";
-import { startLinuxResearch } from "../sim/linuxQuest.js?v=6833c3e7603d";
+import { chooseDecision } from "../sim/decisions.js?v=066569730f10";
+import { readNotice, hireContentProgrammer, reviewNotices } from "../sim/notices.js?v=066569730f10";
+import { startLinuxResearch } from "../sim/linuxQuest.js?v=066569730f10";
 export function createNoticeActionsPort(getState) {
     return {
         review() { reviewNotices(getState()); },

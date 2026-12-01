@@ -1,4 +1,4 @@
-import { roomBounds } from "./room.js?v=6833c3e7603d";
+import { roomBounds } from "./room.js?v=066569730f10";
 export function furnitureLimit(s, kind) {
     return furnitureSlots(s).filter(p => p.surface === (kind === "poster" ? "wall" : "floor")).length;
 }

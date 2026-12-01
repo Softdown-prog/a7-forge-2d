@@ -1,6 +1,6 @@
-import { pcCount } from "../sim/engine.js?v=6833c3e7603d";
-import { ERA_GAME_CATALOG, licenseEraGame } from "../sim/eraGames.js?v=6833c3e7603d";
-import { GPU_GAME_CATALOG, licenseGpuGame, toggleGpuGameInstallation, installGpuGameOnAvailablePcs, cancelGpuGameInstallation } from "../sim/gpuGames.js?v=6833c3e7603d";
+import { pcCount } from "../sim/engine.js?v=066569730f10";
+import { ERA_GAME_CATALOG, licenseEraGame } from "../sim/eraGames.js?v=066569730f10";
+import { GPU_GAME_CATALOG, licenseGpuGame, toggleGpuGameInstallation, installGpuGameOnAvailablePcs, cancelGpuGameInstallation } from "../sim/gpuGames.js?v=066569730f10";
 const invalid = { ok: false, message: "Jogo ou computador inválido." };
 const knownGpu = (id) => GPU_GAME_CATALOG.some(g => g.id === id);
 const validIndex = (s, i) => Number.isInteger(i) && i >= 0 && i < pcCount(s);

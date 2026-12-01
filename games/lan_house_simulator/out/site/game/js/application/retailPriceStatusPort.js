@@ -1,4 +1,4 @@
-import { productPrice } from "../sim/economy.js?v=6833c3e7603d";
+import { productPrice } from "../sim/economy.js?v=066569730f10";
 const PRODUCTS = [
     { id: "soda", label: "Refrigerante" },
     { id: "candy", label: "Doce" },

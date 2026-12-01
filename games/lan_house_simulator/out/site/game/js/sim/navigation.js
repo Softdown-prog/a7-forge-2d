@@ -1,7 +1,7 @@
-import { roomBounds } from "./room.js?v=6833c3e7603d";
-import { hallwayRoute } from "./route.js?v=6833c3e7603d";
-import { editableObjects, objectRect } from "./layoutGeometry.js?v=6833c3e7603d";
-import { consoleFootprints } from "./consoleLayout.js?v=6833c3e7603d";
+import { roomBounds } from "./room.js?v=066569730f10";
+import { hallwayRoute } from "./route.js?v=066569730f10";
+import { editableObjects, objectRect } from "./layoutGeometry.js?v=066569730f10";
+import { consoleFootprints } from "./consoleLayout.js?v=066569730f10";
 function rectStepClear(objects, from, to) {
     const inside = (r, p) => p.x > r.minX + .005 && p.x < r.maxX - .005 && p.y > r.minY + .005 && p.y < r.maxY - .005;
     const count = Math.max(1, Math.ceil(Math.hypot(to.x - from.x, to.y - from.y) / .05));

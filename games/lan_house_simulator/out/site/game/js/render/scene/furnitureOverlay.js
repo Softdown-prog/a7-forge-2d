@@ -1,7 +1,7 @@
-import { cameraForGame, iso } from "../isometric.js?v=6833c3e7603d";
-import { furnitureSlots, occupiedFurnitureSlots } from "../../sim/furnitureLayout.js?v=6833c3e7603d";
-import { availablePlacementSlots, furnitureLocations } from "../../sim/shop.js?v=6833c3e7603d";
-import { drawPurchasedFurniture } from "./furnitureArt.js?v=6833c3e7603d";
+import { cameraForGame, iso } from "../isometric.js?v=066569730f10";
+import { furnitureSlots, occupiedFurnitureSlots } from "../../sim/furnitureLayout.js?v=066569730f10";
+import { availablePlacementSlots, furnitureLocations } from "../../sim/shop.js?v=066569730f10";
+import { drawPurchasedFurniture } from "./furnitureArt.js?v=066569730f10";
 /** Edit-mode previews draw the same geometry as purchased furniture. */
 /** The ghost shares the exact geometry with purchased furniture. */
 export function drawPlacementCandidates(ctx, s, kind, hoveredId, rotation = 0) {

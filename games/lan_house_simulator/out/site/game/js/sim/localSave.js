@@ -1,6 +1,6 @@
-import { isValidSave } from "./engine.js?v=6833c3e7603d";
-import { snapshotGameState } from "./saveTransfer.js?v=6833c3e7603d";
-import { DAY_MINUTES, GAME_SAVE_KEY } from "./types.js?v=6833c3e7603d";
+import { isValidSave } from "./engine.js?v=066569730f10";
+import { snapshotGameState } from "./saveTransfer.js?v=066569730f10";
+import { DAY_MINUTES, GAME_SAVE_KEY } from "./types.js?v=066569730f10";
 export const GAME_SAVE_BACKUP_KEY = GAME_SAVE_KEY + "-backup";
 function decode(raw) {
     if (!raw || raw.length > 2_000_000)

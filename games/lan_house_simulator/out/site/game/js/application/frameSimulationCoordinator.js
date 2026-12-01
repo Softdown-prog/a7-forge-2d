@@ -2,7 +2,7 @@
  * Keeps animation capture before clock advancement and resets interpolation
  * whenever eligibility for movement changes.
  */
-import { frameActivitySnapshot } from "./frameActivity.js?v=6833c3e7603d";
+import { frameActivitySnapshot } from "./frameActivity.js?v=066569730f10";
 export function createFrameSimulationCoordinator(actions) {
     let wasSimulating = false;
     return {

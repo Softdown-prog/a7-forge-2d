@@ -1,14 +1,14 @@
-import { installGameLicensingControls } from "./gameLicensingControls.js?v=6833c3e7603d";
-import { installNoticeControls } from "./noticeControls.js?v=6833c3e7603d";
-import { iconMarkup } from "./presentation.js?v=6833c3e7603d";
-import { installPricingControls } from "./pricingControls.js?v=6833c3e7603d";
-import { installPs2Controls } from "./ps2Panels.js?v=6833c3e7603d";
-import { installPs1Controls } from "./ps1Controls.js?v=6833c3e7603d";
-import { installRuntimeInteractionBindings } from "./runtimeInteractionBindings.js?v=6833c3e7603d";
-import { installServiceControls } from "./serviceControls.js?v=6833c3e7603d";
-import { installShopControls } from "./shopControls.js?v=6833c3e7603d";
-import { installStationControls } from "./stationControls.js?v=6833c3e7603d";
-import { renderTimeWeatherPanel } from "./timeWeatherPanel.js?v=6833c3e7603d";
+import { installGameLicensingControls } from "./gameLicensingControls.js?v=066569730f10";
+import { installNoticeControls } from "./noticeControls.js?v=066569730f10";
+import { iconMarkup } from "./presentation.js?v=066569730f10";
+import { installPricingControls } from "./pricingControls.js?v=066569730f10";
+import { installPs2Controls } from "./ps2Panels.js?v=066569730f10";
+import { installPs1Controls } from "./ps1Controls.js?v=066569730f10";
+import { installRuntimeInteractionBindings } from "./runtimeInteractionBindings.js?v=066569730f10";
+import { installServiceControls } from "./serviceControls.js?v=066569730f10";
+import { installShopControls } from "./shopControls.js?v=066569730f10";
+import { installStationControls } from "./stationControls.js?v=066569730f10";
+import { renderTimeWeatherPanel } from "./timeWeatherPanel.js?v=066569730f10";
 export function installRuntimeControls(options) {
     const { elements: e, state, ports, panels, placement, session, editor: layoutEditor, window: win } = options;
     const { document, canvas, shopCatalog, noticesList, maintenancePanel, gpuList, gpuPcChoice, licensePanel, gpuGamePanel, eraGamePanel } = e;

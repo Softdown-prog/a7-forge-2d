@@ -1,6 +1,6 @@
-import { renderPs1AdminPanel } from "./ps1AdminPanel.js?v=6833c3e7603d";
-import { renderStaffStatusPanel } from "./staffStatusPanel.js?v=6833c3e7603d";
-import { renderServiceAccessStatus } from "./serviceAccessStatusPanel.js?v=6833c3e7603d";
+import { renderPs1AdminPanel } from "./ps1AdminPanel.js?v=066569730f10";
+import { renderStaffStatusPanel } from "./staffStatusPanel.js?v=066569730f10";
+import { renderServiceAccessStatus } from "./serviceAccessStatusPanel.js?v=066569730f10";
 export function renderAdminServicesConsoles(options) {
     if (options.consolesTab)
         renderPs1AdminPanel(options.ps1, {

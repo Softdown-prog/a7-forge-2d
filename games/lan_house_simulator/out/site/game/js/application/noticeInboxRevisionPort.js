@@ -1,4 +1,4 @@
-import { linuxDay } from "../sim/linuxQuest.js?v=6833c3e7603d";
+import { linuxDay } from "../sim/linuxQuest.js?v=066569730f10";
 export function createNoticeInboxRevisionPort(getState) {
     return { snapshot() {
             const s = getState();

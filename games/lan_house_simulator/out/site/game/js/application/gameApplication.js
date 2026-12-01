@@ -1,10 +1,10 @@
-import { finishWindowsInstallations } from "../sim/windowsInstallation.js?v=6833c3e7603d";
-import { addLog } from "../sim/simulationState.js?v=6833c3e7603d";
-import { WINDOWS_ERAS } from "../sim/eraCatalog.js?v=6833c3e7603d";
-import { createAccountGamePort } from "./accountGamePort.js?v=6833c3e7603d";
-import { createGameFramePort } from "./gameFramePort.js?v=6833c3e7603d";
-import { createGamePorts } from "./gamePorts.js?v=6833c3e7603d";
-import { createGameSessionPort } from "./gameSessionPort.js?v=6833c3e7603d";
+import { finishWindowsInstallations } from "../sim/windowsInstallation.js?v=066569730f10";
+import { addLog } from "../sim/simulationState.js?v=066569730f10";
+import { WINDOWS_ERAS } from "../sim/eraCatalog.js?v=066569730f10";
+import { createAccountGamePort } from "./accountGamePort.js?v=066569730f10";
+import { createGameFramePort } from "./gameFramePort.js?v=066569730f10";
+import { createGamePorts } from "./gamePorts.js?v=066569730f10";
+import { createGameSessionPort } from "./gameSessionPort.js?v=066569730f10";
 export function createGameApplication(options) {
     let game;
     const sessionPort = createGameSessionPort(options.store, () => game);

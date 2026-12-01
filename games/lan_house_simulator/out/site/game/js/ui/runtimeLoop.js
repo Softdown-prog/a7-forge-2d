@@ -1,9 +1,9 @@
 /** Browser frame adapter: simulation, events, presentation, HUD, then the next RAF. */
-import { createFrameSchedule } from "../application/frameSchedule.js?v=6833c3e7603d";
-import { createFrameSimulationCoordinator } from "../application/frameSimulationCoordinator.js?v=6833c3e7603d";
-import { installFrameInteractionTracker } from "./frameInteractionTracker.js?v=6833c3e7603d";
-import { createFramePresentationCoordinator } from "./framePresentationCoordinator.js?v=6833c3e7603d";
-import { createFrameViewportState } from "./frameViewportState.js?v=6833c3e7603d";
+import { createFrameSchedule } from "../application/frameSchedule.js?v=066569730f10";
+import { createFrameSimulationCoordinator } from "../application/frameSimulationCoordinator.js?v=066569730f10";
+import { installFrameInteractionTracker } from "./frameInteractionTracker.js?v=066569730f10";
+import { createFramePresentationCoordinator } from "./framePresentationCoordinator.js?v=066569730f10";
+import { createFrameViewportState } from "./frameViewportState.js?v=066569730f10";
 export function createRuntimeLoop(options) {
     const { document, window: win, canvas, state, framePort, scene, editor: layoutEditor } = options;
     const frameSchedule = createFrameSchedule(), framePresentation = createFramePresentationCoordinator(frameSchedule);

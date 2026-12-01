@@ -1,12 +1,12 @@
-import { validateObjectPlacements } from "./editableObjects.js?v=6833c3e7603d";
-import { DAY_MINUTES } from "./types.js?v=6833c3e7603d";
-import { GAME_LAST_MINUTE } from "./mailCalendar.js?v=6833c3e7603d";
-import { isValidSave } from "./engine.js?v=6833c3e7603d";
-import { validFurniturePlacements } from "./shop.js?v=6833c3e7603d";
-import { validRoomExtensions } from "./room.js?v=6833c3e7603d";
-import { validInteriorWalls, validInteriorDoors } from "./walls.js?v=6833c3e7603d";
-import { validAnnexComputers } from "./stations.js?v=6833c3e7603d";
-import { MIN_HOURLY_PRICE } from "./historicalEconomy.js?v=6833c3e7603d";
+import { validateObjectPlacements } from "./editableObjects.js?v=066569730f10";
+import { DAY_MINUTES } from "./types.js?v=066569730f10";
+import { GAME_LAST_MINUTE } from "./mailCalendar.js?v=066569730f10";
+import { isValidSave } from "./engine.js?v=066569730f10";
+import { validFurniturePlacements } from "./shop.js?v=066569730f10";
+import { validRoomExtensions } from "./room.js?v=066569730f10";
+import { validInteriorWalls, validInteriorDoors } from "./walls.js?v=066569730f10";
+import { validAnnexComputers } from "./stations.js?v=066569730f10";
+import { MIN_HOURLY_PRICE } from "./historicalEconomy.js?v=066569730f10";
 export const SAVE_EXPORT_FORMAT = "softdown-lan-house-save";
 /** Exclui filas visuais efêmeras. O estado econômico e das estações
  * permanece idêntico, inclusive em saves antigos importados. */
@@ -45,7 +45,7 @@ export function parseImportedSave(input) {
     const validCents = (value) => Number.isFinite(value) &&
         Math.abs(value * 100 - Math.round(value * 100)) < 1e-4;
     if (!Number.isInteger(state.totalMinutes) || state.totalMinutes < 0 || state.totalMinutes > 1e9 ||
-        Math.abs(state.cash) > 1e9 || (historical ? !validCents(state.cash) : !Number.isInteger(state.cash)) ||
+        Math.abs(state.cash) > 1e9 || ((historical || state.bank) ? !validCents(state.cash) : !Number.isInteger(state.cash)) ||
         !Number.isInteger(state.rng) || state.rng < 0 ||
         (historical ? (!validCents(state.pricePerHour) || state.pricePerHour < MIN_HOURLY_PRICE ||
             state.pricePerHour > 40) : (!Number.isInteger(state.pricePerHour) ||

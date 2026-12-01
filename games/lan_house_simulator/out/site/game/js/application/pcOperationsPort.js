@@ -1,11 +1,11 @@
-import { pcCount, pcWear, pcBroken } from "../sim/engine.js?v=6833c3e7603d";
-import { stationPoweredOn, stationHasCustomer } from "../sim/stationPower.js?v=6833c3e7603d";
-import { employeeHired } from "../sim/staff.js?v=6833c3e7603d";
-import { workPhaseLabel } from "../sim/staffPresentation.js?v=6833c3e7603d";
-import { serviceVisitCost } from "../sim/historicalEconomy.js?v=6833c3e7603d";
-import { gameYear } from "../sim/era.js?v=6833c3e7603d";
-import { isLinuxPc } from "../sim/linuxQuest.js?v=6833c3e7603d";
-import { windowsInstallProgress } from "../sim/windowsInstallation.js?v=6833c3e7603d";
+import { pcCount, pcWear, pcBroken } from "../sim/engine.js?v=066569730f10";
+import { stationPoweredOn, stationHasCustomer } from "../sim/stationPower.js?v=066569730f10";
+import { employeeHired } from "../sim/staff.js?v=066569730f10";
+import { workPhaseLabel } from "../sim/staffPresentation.js?v=066569730f10";
+import { serviceVisitCost } from "../sim/historicalEconomy.js?v=066569730f10";
+import { gameYear } from "../sim/era.js?v=066569730f10";
+import { isLinuxPc } from "../sim/linuxQuest.js?v=066569730f10";
+import { windowsInstallProgress } from "../sim/windowsInstallation.js?v=066569730f10";
 export function createPcOperationsPort(getState) {
     return {
         overview() {

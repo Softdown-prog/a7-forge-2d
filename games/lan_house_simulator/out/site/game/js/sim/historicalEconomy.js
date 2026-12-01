@@ -1,10 +1,10 @@
-import { DAY_MINUTES } from "./types.js?v=6833c3e7603d";
-import { GAME_LAST_YEAR, GAME_FIRST_YEAR, DAYS_PER_YEAR } from "./mailCalendar.js?v=6833c3e7603d";
-import { hardwareFor } from "./hardware.js?v=6833c3e7603d";
-import { hardwarePart } from "./hardwareCatalog.js?v=6833c3e7603d";
-import { installedWindows, WINDOWS_ERAS } from "./eraCatalog.js?v=6833c3e7603d";
-import { gpuSpec, installedGpu } from "./gpu.js?v=6833c3e7603d";
-import { lcdSpec, installedLcd } from "./computerModels.js?v=6833c3e7603d";
+import { DAY_MINUTES } from "./types.js?v=066569730f10";
+import { GAME_LAST_YEAR, GAME_FIRST_YEAR, DAYS_PER_YEAR } from "./mailCalendar.js?v=066569730f10";
+import { hardwareFor } from "./hardware.js?v=066569730f10";
+import { hardwarePart } from "./hardwareCatalog.js?v=066569730f10";
+import { installedWindows, WINDOWS_ERAS } from "./eraCatalog.js?v=066569730f10";
+import { gpuSpec, installedGpu } from "./gpu.js?v=066569730f10";
+import { lcdSpec, installedLcd } from "./computerModels.js?v=066569730f10";
 /** IPCA oficial do IBGE, acumulado em cada ano civil (%).
  * Quando o ano ainda não foi encerrado, a simulação congela o último
  * índice conhecido: não inventar números para o futuro. */

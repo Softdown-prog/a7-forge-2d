@@ -1,5 +1,5 @@
-import { collectPs1Entries } from "./ps1.js?v=6833c3e7603d";
-import { collectPs2Entries } from "./ps2.js?v=6833c3e7603d";
+import { collectPs1Entries } from "./ps1.js?v=066569730f10";
+import { collectPs2Entries } from "./ps2.js?v=066569730f10";
 export function createConsoleRegistry(entries) {
     const handlers = new Map();
     for (const [generation, collect] of entries) {

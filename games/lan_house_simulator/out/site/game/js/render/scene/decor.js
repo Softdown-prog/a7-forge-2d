@@ -1,10 +1,10 @@
-import { builtPosters } from "../../sim/editableObjects.js?v=6833c3e7603d";
-import { cosmeticAvailable } from "../../sim/premiumCosmetics.js?v=6833c3e7603d";
-import { yearFromMinutes } from "../../sim/historicalEconomy.js?v=6833c3e7603d";
-import { iso, polygon } from "../isometric.js?v=6833c3e7603d";
-import { drawLampHalo, lampPositions } from "../lighting.js?v=6833c3e7603d";
-import { drawPremiumWallPoster } from "../premiumRoomArt.js?v=6833c3e7603d";
-import { drawWallPoster } from "../posterArt.js?v=6833c3e7603d";
+import { builtPosters } from "../../sim/editableObjects.js?v=066569730f10";
+import { cosmeticAvailable } from "../../sim/premiumCosmetics.js?v=066569730f10";
+import { yearFromMinutes } from "../../sim/historicalEconomy.js?v=066569730f10";
+import { iso, polygon } from "../isometric.js?v=066569730f10";
+import { drawLampHalo, lampPositions } from "../lighting.js?v=066569730f10";
+import { drawPremiumWallPoster } from "../premiumRoomArt.js?v=066569730f10";
+import { drawWallPoster } from "../posterArt.js?v=066569730f10";
 export function drawRoomDecor(ctx, camera, bounds, s) {
     const minX = bounds.minX, w = bounds.maxX, south = bounds.maxY, north = bounds.minY;
     // Light cones below each lamp belong to the static wall paint.

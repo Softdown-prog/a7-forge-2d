@@ -1,12 +1,12 @@
-import { buyComputer, availablePlacementSlots } from "../sim/shop.js?v=6833c3e7603d";
-import { linuxMachineSpec } from "../sim/linuxMachines.js?v=6833c3e7603d";
-import { buyPrinter } from "../sim/printService.js?v=6833c3e7603d";
-import { buyDiscCopier } from "../sim/discCopy.js?v=6833c3e7603d";
-import { expandShop } from "../sim/economy.js?v=6833c3e7603d";
-import { expandDirection } from "../sim/room.js?v=6833c3e7603d";
-import { buyPs2Station } from "../sim/ps2.js?v=6833c3e7603d";
-import { buyPs1Station } from "../sim/ps1.js?v=6833c3e7603d";
-import { subscribeTopGames, cancelTopGames } from "../sim/topGamesMagazines.js?v=6833c3e7603d";
+import { buyComputer, availablePlacementSlots } from "../sim/shop.js?v=066569730f10";
+import { linuxMachineSpec } from "../sim/linuxMachines.js?v=066569730f10";
+import { buyPrinter } from "../sim/printService.js?v=066569730f10";
+import { buyDiscCopier } from "../sim/discCopy.js?v=066569730f10";
+import { expandShop } from "../sim/economy.js?v=066569730f10";
+import { expandDirection } from "../sim/room.js?v=066569730f10";
+import { buyPs2Station } from "../sim/ps2.js?v=066569730f10";
+import { buyPs1Station } from "../sim/ps1.js?v=066569730f10";
+import { subscribeTopGames, cancelTopGames } from "../sim/topGamesMagazines.js?v=066569730f10";
 const furniture = (s) => s === "poster" || s === "plant" || s === "table";
 const extension = (s) => s === "west" || s === "east" || s === "north";
 export function createShopActionsPort(getState) {

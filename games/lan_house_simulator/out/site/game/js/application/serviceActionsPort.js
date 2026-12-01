@@ -1,7 +1,7 @@
-import { stockItem, contractSupplier, licenseGames, upgradeInternet, repairInternet } from "../sim/economy.js?v=6833c3e7603d";
-import { launchPromotion } from "../sim/promotion.js?v=6833c3e7603d";
-import { requestCleaning } from "../sim/services.js?v=6833c3e7603d";
-import { employeeHired, hireEmployee, dismissEmployee } from "../sim/staff.js?v=6833c3e7603d";
+import { stockItem, contractSupplier, licenseGames, upgradeInternet, repairInternet } from "../sim/economy.js?v=066569730f10";
+import { launchPromotion } from "../sim/promotion.js?v=066569730f10";
+import { requestCleaning } from "../sim/services.js?v=066569730f10";
+import { employeeHired, hireEmployee, dismissEmployee } from "../sim/staff.js?v=066569730f10";
 const invalidItem = { ok: false, message: "Mercadoria inválida." };
 const invalidRole = { ok: false, message: "Função de funcionário inválida." };
 const isItem = (item) => item === "soda" || item === "candy" || item === "snacks";

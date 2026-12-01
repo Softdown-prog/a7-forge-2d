@@ -1,7 +1,7 @@
-import { gameYear } from "../sim/era.js?v=6833c3e7603d";
-import { quotePrinter } from "../sim/printService.js?v=6833c3e7603d";
-import { quoteDiscCopier, DISC_COPIER_YEAR } from "../sim/discCopy.js?v=6833c3e7603d";
-import { shopPrice } from "../sim/shop.js?v=6833c3e7603d";
+import { gameYear } from "../sim/era.js?v=066569730f10";
+import { quotePrinter } from "../sim/printService.js?v=066569730f10";
+import { quoteDiscCopier, DISC_COPIER_YEAR } from "../sim/discCopy.js?v=066569730f10";
+import { shopPrice } from "../sim/shop.js?v=066569730f10";
 export function createShopServiceOffersPort(getState) {
     return { snapshot(id) {
             const s = getState(), price = shopPrice(s, id);

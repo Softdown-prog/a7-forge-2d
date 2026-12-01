@@ -1,12 +1,12 @@
-import { linuxDay, linuxNextMagazineDueDay, LINUX_MAGAZINE_ISSUE_COST, LINUX_MAGAZINE_TITLES, nextLinuxLetter, recordLinuxMail } from "./linuxQuest.js?v=6833c3e7603d";
-import { entrance } from "./simulationState.js?v=6833c3e7603d";
-import { TOP_GAMES_ISSUES, dueTopGamesIssue, nextTopGamesDeliveryDay, topGamesIssuePrice, receiveTopGamesIssue } from "./topGamesMagazines.js?v=6833c3e7603d";
-import { counterQueue } from "./route.js?v=6833c3e7603d";
-import { workerRoute } from "./workerNavigation.js?v=6833c3e7603d";
-import { canTraverseLocalStep } from "./navigation.js?v=6833c3e7603d";
-import { directionFromDelta } from "./direction.js?v=6833c3e7603d";
-import { deliverLinuxMagazineNotice, deliverTopGamesMagazineNotice } from "./notices.js?v=6833c3e7603d";
-import { handoffMinutes } from "./characters/postman.js?v=6833c3e7603d";
+import { linuxDay, linuxNextMagazineDueDay, LINUX_MAGAZINE_ISSUE_COST, LINUX_MAGAZINE_TITLES, nextLinuxLetter, recordLinuxMail } from "./linuxQuest.js?v=066569730f10";
+import { entrance } from "./simulationState.js?v=066569730f10";
+import { TOP_GAMES_ISSUES, dueTopGamesIssue, nextTopGamesDeliveryDay, topGamesIssuePrice, receiveTopGamesIssue } from "./topGamesMagazines.js?v=066569730f10";
+import { counterQueue } from "./route.js?v=066569730f10";
+import { workerRoute } from "./workerNavigation.js?v=066569730f10";
+import { canTraverseLocalStep } from "./navigation.js?v=066569730f10";
+import { directionFromDelta } from "./direction.js?v=066569730f10";
+import { deliverLinuxMagazineNotice, deliverTopGamesMagazineNotice } from "./notices.js?v=066569730f10";
+import { handoffMinutes } from "./characters/postman.js?v=066569730f10";
 export const POSTMAN_HANDOFF_MINUTES = handoffMinutes;
 export const postmanDoor = (s) => entrance(s);
 export const postmanCounter = (s) => {

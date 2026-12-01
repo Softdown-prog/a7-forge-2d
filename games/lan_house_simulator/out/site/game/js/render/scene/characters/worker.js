@@ -1,13 +1,13 @@
-import { pcPosition } from "../../../sim/engine.js?v=6833c3e7603d";
-import { binSpots } from "../../../sim/services.js?v=6833c3e7603d";
-import { workPhaseLabel } from "../../../sim/staffPresentation.js?v=6833c3e7603d";
-import { technicianContactPoint } from "../../../sim/staffWorksites.js?v=6833c3e7603d";
-import { iso } from "../../isometric.js?v=6833c3e7603d";
-import { drawActorSprite as drawActor } from "../../actorSprites.js?v=6833c3e7603d";
-import { workerMotion } from "../../workerMotion.js?v=6833c3e7603d";
-import { drawWorkContact } from "../../workEffects.js?v=6833c3e7603d";
-import { drawCleanerTool } from "./cleanerTool.js?v=6833c3e7603d";
-import { drawTechnicianTool } from "./technicianTool.js?v=6833c3e7603d";
+import { pcPosition } from "../../../sim/engine.js?v=066569730f10";
+import { binSpots } from "../../../sim/services.js?v=066569730f10";
+import { workPhaseLabel } from "../../../sim/staffPresentation.js?v=066569730f10";
+import { technicianContactPoint } from "../../../sim/staffWorksites.js?v=066569730f10";
+import { iso } from "../../isometric.js?v=066569730f10";
+import { drawActorSprite as drawActor } from "../../actorSprites.js?v=066569730f10";
+import { workerMotion } from "../../workerMotion.js?v=066569730f10";
+import { drawWorkContact } from "../../workEffects.js?v=066569730f10";
+import { drawCleanerTool } from "./cleanerTool.js?v=066569730f10";
+import { drawTechnicianTool } from "./technicianTool.js?v=066569730f10";
 export function drawSceneWorker(ctx, camera, job, time, kind, progress, s) {
     const z = camera.zoom, working = job.phase === "working";
     // Vincula visualmente o funcionário ao equipamento. As linhas e os círculos

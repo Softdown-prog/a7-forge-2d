@@ -1,5 +1,5 @@
-import { hairSheen } from "./rigPrimitives.js?v=6833c3e7603d";
-import { femaleHairBehind, femaleTorso, femaleHairFront, femaleHairBack } from "./femaleRig.js?v=6833c3e7603d";
+import { hairSheen } from "./rigPrimitives.js?v=066569730f10";
+import { femaleHairBehind, femaleTorso, femaleHairFront, femaleHairBack } from "./femaleRig.js?v=066569730f10";
 export const appearance = {
     style: { shirt: "#D28A50", dark: "#915A45", highlight: "#F1BA79",
         pants: "#354866", hair: "#222C42", skin: "#BF866B", trim: "#E7C89A" },

@@ -1,6 +1,6 @@
-import { gameYear } from "../sim/era.js?v=6833c3e7603d";
-import { ERA_GAME_CATALOG, quoteEraGame, eraGameVisitorMultiplier, ERIC_MULTIPLAYER_GAME_ID, multiplayerGameKnown, multiplayerEligiblePcs } from "../sim/eraGames.js?v=6833c3e7603d";
-import { gamePopularityPercent } from "../sim/gamePopularity.js?v=6833c3e7603d";
+import { gameYear } from "../sim/era.js?v=066569730f10";
+import { ERA_GAME_CATALOG, quoteEraGame, eraGameVisitorMultiplier, ERIC_MULTIPLAYER_GAME_ID, multiplayerGameKnown, multiplayerEligiblePcs } from "../sim/eraGames.js?v=066569730f10";
+import { gamePopularityPercent } from "../sim/gamePopularity.js?v=066569730f10";
 export function createClassicGamesCatalogPort(getState) {
     return { snapshot() {
             const game = getState(), year = gameYear(game), owned = game.licensedEraGames ?? [];

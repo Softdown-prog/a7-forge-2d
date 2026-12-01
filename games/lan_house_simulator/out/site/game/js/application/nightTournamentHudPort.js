@@ -1,6 +1,6 @@
-import { knockoutCurrentMatch } from "../sim/nightKnockout.js?v=6833c3e7603d";
-import { tournamentStandings } from "../sim/nightTournament.js?v=6833c3e7603d";
-import { nightPrizePresentation, nightReopeningPresentation, prizeAmountText } from "./nightPresentation.js?v=6833c3e7603d";
+import { knockoutCurrentMatch } from "../sim/nightKnockout.js?v=066569730f10";
+import { tournamentStandings } from "../sim/nightTournament.js?v=066569730f10";
+import { nightPrizePresentation, nightReopeningPresentation, prizeAmountText } from "./nightPresentation.js?v=066569730f10";
 export function createNightTournamentHudPort(getState) {
     return { snapshot() {
             const state = getState(), transition = nightReopeningPresentation(state), payment = nightPrizePresentation(state), n = state.nightMeetup, t = n?.tournament;

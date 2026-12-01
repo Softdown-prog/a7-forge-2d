@@ -1,5 +1,5 @@
-import { renderNoticeWindowStatus } from "./noticeWindowStatusPanel.js?v=6833c3e7603d";
-import { renderNoticeInbox } from "./noticeInboxPanel.js?v=6833c3e7603d";
+import { renderNoticeWindowStatus } from "./noticeWindowStatusPanel.js?v=066569730f10";
+import { renderNoticeInbox } from "./noticeInboxPanel.js?v=066569730f10";
 export function createNoticeWindowRefresh(options) {
     let lastStatus = "";
     return { refresh(open, force) {
