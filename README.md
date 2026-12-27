@@ -100,3 +100,7 @@ Veja a [comparação do ipê amarelo e os controles de copa florida](docs/A7_FLO
 Veja também o [refinamento de casca, raízes e estabilidade dos reparos](docs/A7_WOOD_AND_REPAIR.md).
 
 - [Melhorias gerais do desenho: 704 variantes, 44 famílias e comparação real](tools/visitor_forge_2d/docs/A7_GENERAL_DRAWING.md)
+
+## Contato para licenciamento
+
+Para consultas sobre licenciamento de materiais de titularidade da Softdown, escreva para **softloady@gmail.com**. As licenças e permissões existentes permanecem inalteradas.
